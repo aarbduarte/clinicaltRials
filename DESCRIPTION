@@ -1,0 +1,19 @@
+Package: clinicalTialsgov
+Title: clinicaltRialsgov (Interacts and Retrieves Data From ClinicalsTrials.gov API)
+Version: 0.0.0.9000
+Authors@R: 
+    person("André", "Duarte", , "aarbduarte@gmail.com", role = c("aut", "cre"))
+Description: This package sets functions to query and retrieve data from NIH's Clinical Trials website (ClinicalTrials.gov) via its REST API.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    httr2,
+    jsonlite,
+    purrr,
+    rlang,
+    tibble,
+    utils
+Suggests: 
+    httpuv

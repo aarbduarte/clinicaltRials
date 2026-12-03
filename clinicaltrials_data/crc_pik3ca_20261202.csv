@@ -1,0 +1,869 @@
+"nct_id","title","status","start_date","completion","study_type","phase","enrollment","conditions","interventions","eligibility","primary_outcomes","sponsor","has_results"
+"NCT04050345","Tracking Mutations in Cell Free Tumour DNA to Predict Relapse in Early Colorectal Cancer","RECRUITING","2016-12-05","2031-07-31","OBSERVATIONAL",NA,1000,"Colorectal Cancer",NA,"TRACC Part B Inclusion Criteria:
+
+* New diagnosis of histologically confirmed CRC scheduled to undergo surgery with curative intent, with no radiological evidence of metastatic disease.
+* Patients with high grade dysplasia whose imaging is suggestive of colorectal carcinoma (CRC) will be included but will be excluded post-surgery if carcinoma diagnosis is not confirmed
+* Age≥18
+* Ability to give informed consent
+* Able to adhere to follow up schedule
+
+TRACC Part B Exclusion Criteria:
+
+* Scheduled to have neoadjuvant chemotherapy, (neoadjuvant chemoradiotherapy for patients with rectal cancer is permitted)
+* Current or previous other malignancy within 5 years of study entry, except cured basal or squamous cell skin cancer, superficial bladder cancer, prostate intraepithelial neoplasm, carcinoma in situ of the cervix or other non-invasive malignancy
+
+TRACC Part C
+
+Inclusion Criteria:
+
+1. Subject ≥ 18 years of age
+2. Subjects with histologically proven high risk stage II or stage III colon or rectal cancer treated with curative intent with surgery alone (any T, N1 or N2) with no evidence of metastatic disease. High risk stage II is defined as having one or more of the following: T4 disease, obstruction and/or perforation of the primary tumour during the pre-operative period, inadequate nodal harvest as indicated by \<12 nodes examined, poorly differentiated grade on histology, perineural invasion, peritoneal involvement or extramural venous/lymphatic invasion. Subjects must be due to receive adjuvant chemotherapy after surgery or Subjects with histologically proven locally advanced stage III rectal cancer treated with neoadjuvant chemoradiotherapy (any T, N1 or N2, M0) with no evidence of metastatic disease are eligible. Subjects must be due to receive adjuvant chemotherapy after surgery
+3. Fully surgically resected tumour with clear resection margins (i.e., \>1 mm).
+4. Adequate organ function
+
+   * Absolute neutrophil function ≥1.0 x 109/ L
+   * Platelet Count ≥ 75 x 109 / L
+   * Haemoglobin ≥80g/L (blood transfusion before randomisation is allowed)
+   * Adequate renal function (GFR ≥ 50ml/min if single agent capecitabine or CAPOX being administered) as calculated by Cockcroft and Gault equation
+   * Aspartate aminotransferase/ Alanine aminotransferase levels ≤ 2.5 upper limit of normal
+5. Absence of major post-operative complications or other clinical conditions that, in the opinion of the investigator, would contraindicate adjuvant chemotherapy
+6. Patients should be assessed by Oncology team for suitability and assessment for adjuvant chemotherapy, be able to have post-operative ctDNA sample collected and be randomised by week 8 ± 2 weeks after surgery.
+7. ECOG performance status 0- 2
+8. Able to give informed consent
+
+TRACC Part C Exclusion criteria
+
+1\. History of concurrent and previous malignancy within the last 5 years, with the exception of non- melanomatous skin cancer and carcinoma in situ 2. Any major post-operative complications or other clinical conditions that in the opinion of the investigator would contra-indicate adjuvant chemotherapy 3. Any subject not due to receive adjuvant chemotherapy will not be eligible for Part C of the study 4. Hypersensitivity or contraindication to the drug(s) associated with the planned choice of systemic chemotherapy (CAPOX or single agent capecitabine) as stated in the SmPC for each of the drugs 5. Subjects due to receive 5-Flurouracil (5-FU) based adjuvant chemotherapy (either single agent 5-FU or in combination with oxaliplatin) will not be eligible for Part C of the study
+
+\-","TRACC Part B (Translational sub study); TRACC Part C (Randomised ctDNA guided adjuvant chemotherapy versus SoC study):","Royal Marsden NHS Foundation Trust",FALSE
+"NCT07536113","Assessing the Efficacy and Safety of ctDNA-driven Selection for Anti-EGFR Retreatment in a Real World Metastatic Colorectal Cancer Patients Cohort (the REalCHALLENGE Study)","RECRUITING","2024-03-01","2028-09-01","OBSERVATIONAL",NA,250,"Metastatic Colorectal Cancer (CRC)",NA,"Inclusion criteria
+
+1. Patients diagnosed with MSS RAS and BRAF wild-type (on solid tissue) mCRC and screened by ctDNA within the MEN1611-02 clinical trial;
+2. Informed consent signature from alive patient;
+3. Availability of clinical data detailing the outcome to the first treatment received by patients following the blood draw for ctDNA analysis performed as per screening procedures within the MEN1611-02 clinical trial;
+4. Signed informed consent for molecular screening within the MEN1611-02 clinical trial.
+5. Age ≥ 18.
+
+Exclusion criteria
+
+1. No data available detailing the outcome to the first treatment received by patients following the blood draw for ctDNA analysis performed as per screening procedures within the MEN1611-02 clinical trial.
+2. Patients enrolled and treated within the MEN1611-02 clinical trial.","Efficacy anti-EGFR rechallenge","Niguarda Hospital",FALSE
+"NCT03542877","Investigating Cabozantinib in Patients With Refractory Metastatic Colorectal Cancer","COMPLETED","2018-06-01","2022-03-07","INTERVENTIONAL","PHASE2",44,"Colorectal Cancer","Oral Tablet: Cabozantinib","Inclusion Criteria:
+
+1. The subject has a histologic or cytologic diagnosis of colorectal adenocarcinoma that is metastatic or unresectable and is refractory to or progressed (or relapsed) following a fluoropyrimidine, irinotecan, oxaliplatin, and bevacizumab; prior epidermal growth factor inhibitor therapy is required for patients with left-sided, RAS wild-type tumors; prior FDA-approved PD-1 inhibitor therapy is required for patients with MSI-H colorectal cancer. Prior regorafenib or TAS-102 treatment is not required.
+2. Measurable disease per RECIST 1.1 as determined by the investigator.
+3. The subject has had an assessment of all known disease sites e.g., by computerized tomography (CT) scan and/or magnetic resonance imaging (MRI) within 28 days before the first dose of cabozantinib.
+4. The subject is ≥ 18 years old on the day of consent.
+5. The subject has an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.
+6. Recovery to baseline or ≤ Grade 1 CTCAE v.4.0 from toxicities related to any prior treatments, unless AE(s) are clinically nonsignificant and/or stable on supportive therapy.
+7. Adequate archival frozen or fixed tissue available from primary or metastatic site for genotypic analysis (at least 15 unstained slides and/or tumor block).
+8. The subject has organ and marrow function and laboratory values as follows within 7 days before the first dose of cabozantinib:
+
+   1. ANC ≥ 1500/mm3 without colony stimulating factor support;
+   2. Platelets ≥ 100,000/mm3;
+   3. Hemoglobin ≥ 9 g/dL;
+   4. Bilirubin ≤ 1.5 x ULN. For subjects with known Gilbert's disease, bilirubin ≤ 3.0 mg/dL;
+   5. Serum albumin ≥ 2.8 g/dl;
+   6. Serum creatinine ≤ 1.5 x ULN or creatinine clearance (CrCl) ≥ 40 mL/min. For creatinine clearance estimation, the Cockcroft and Gault equation should be used:
+
+      * Male: CrCl (mL/min) = (140 - age) × wt (kg) / (serum creatinine × 72);
+      * Female: Multiply above result by 0.85;
+   7. ALT and AST ≤ 3.0 x ULN;
+   8. Lipase \< 2.0 x the upper limit of normal and no radiologic or clinical evidence of pancreatitis;
+   9. UPCR ≤ 1;
+   10. Serum phosphorus, calcium, magnesium and potassium ≥ LLN.
+9. The subject is capable of understanding and complying with the protocol requirements and has signed the informed consent document.
+10. Sexually active subjects (men and women) must agree to use medically accepted barrier methods of contraception (eg, male or female condom) during the study and for 4 months after the last dose of study drug(s), even if oral contraceptives are also used. All subjects of reproductive potential must agree to use both a barrier method and a second method of birth control or practice abstinence during the study and for 4 months after the last dose of study drug(s).
+
+Exclusion Criteria:
+
+1. The subject has received cytotoxic chemotherapy (including investigational cytotoxic chemotherapy) or biologic agents (eg, cytokines or antibodies) within 3 weeks, or nitrosoureas/mitomycin C within 6 weeks before the first dose of study treatment;
+2. Prior treatment with cabozantinib;
+3. Radiation therapy for bone metastasis within 2 weeks, any other external radiation therapy within 4 weeks before the first dose of study treatment. Systemic treatment with radionuclides within 6 weeks before the first dose of study treatment. Subjects with clinically relevant ongoing complications from prior radiation therapy are not eligible;
+4. Receipt of any type of small molecule kinase inhibitor (including investigational kinase inhibitor) within 14 days before the first dose of study treatment. Note: Subjects with prostate cancer currently receiving LHRH or GnRH agonists may be maintained on these agents;
+5. The subject has received any other type of investigational agent within 28 days before the first dose of study treatment;
+6. Known brain metastases or cranial epidural disease unless adequately treated with radiotherapy and/or surgery (including radiosurgery) and stable for at least 4 weeks before the first dose of study treatment. Eligible subjects must be neurologically asymptomatic and without corticosteroid treatment at the time of the start of study treatment;
+7. The subject has prothrombin time (PT)/INR or partial thromboplastin time (PTT) test ≥ 1.3 x the laboratory ULN within 7 days before the first dose of study treatment;
+8. Concomitant anticoagulation at therapeutic doses with oral anticoagulants (eg, warfarin, direct thrombin and Factor Xa inhibitors) or platelet inhibitors (eg, clopidogrel); Note: Low-dose aspirin for cardioprotection (per local applicable guidelines), low-dose warfarin (\< 1 mg/day), and low dose, low molecular weight heparins (LMWH) are permitted. Anticoagulation with therapeutic doses of LMWH is allowed in subjects without radiographic evidence of brain metastasis, who are on a stable dose of LMWH for at least 12 weeks before randomization, and who have had no complications from a thromboembolic event or the anticoagulation regimen. ;
+9. The subject has experienced any of the following:
+
+   1. clinically-significant GI bleeding within 6 months before the first dose of study treatment;
+   2. hemoptysis of ≥ 0.5 teaspoon (2.5ml) of red blood within 3 months before the first dose of study treatment;
+   3. any other signs indicative of pulmonary hemorrhage within 3 months before the first dose of study treatment.
+10. The subject has radiographic evidence of cavitating pulmonary lesion(s);
+11. The subject has tumor invading or encasing any major blood vessels;
+12. The subject has evidence of clinically significant bleeding from tumor invading the GI tract (esophagus, stomach, small or large bowel, rectum or anus), or any evidence of endotracheal or endobronchial tumor within 28 days before the first dose of cabozantinib;
+13. The subject has uncontrolled, significant intercurrent or recent illness including, but not limited to, the following conditions:
+
+    a. Cardiovascular disorders including: i. Congestive heart failure (CHF): New York Heart Association (NYHA) Class III (moderate) or Class IV (severe) at the time of screening; ii. Concurrent uncontrolled hypertension defined as sustained blood pressure (BP) \> 150 mm Hg systolic or \> 100 mm Hg diastolic despite optimal antihypertensive treatment within 7 days of the first dose of study treatment; iii. Any history of congenital long QT syndrome; iv. Any of the following within 6 months before the first dose of study treatment:
+    * unstable angina pectoris;
+    * clinically-significant cardiac arrhythmias;
+    * stroke (including transient ischemic attack (TIA), or other ischemic event);
+    * myocardial infarction;
+    * thromboembolic event requiring therapeutic anticoagulation (Note: subjects with a venous filter (eg, vena cava filter) are not eligible for this study).
+
+      b. GI disorders particularly those associated with a high risk of perforation or fistula formation including: i. Active peptic ulcer disease, inflammatory bowel disease (eg, Crohn's disease), diverticulitis, cholecystitis, symptomatic cholangitis or appendicitis, acute pancreatitis or acute obstruction of the pancreatic duct or common bile duct, or gastric outlet obstruction ii. Abdominal fistula, GI perforation, bowel obstruction, intra-abdominal abscess within 6 months before randomization, Note: Complete healing of an intra-abdominal abscess must be confirmed prior to randomization c. Other clinically significant disorders that would preclude safe study participation;
+14. Major surgery within 12 weeks before the first dose of study treatment. Complete wound healing from major surgery must have occurred 1 month before the first dose of study treatment. Minor surgery (including uncomplicated tooth extractions) within 28 days before the first dose of study treatment with complete wound healing at least 10 days before the first dose of study treatment. Subjects with clinically relevant ongoing complications from prior surgery are not eligible;
+15. QTcF \> 500 msec within 1 month before the first dose of study treatment:
+
+    a. Three ECGs must be performed for eligibility determination. If the average of these three consecutive results for QTcF is ≤ 500 msec, the subject meets eligibility in this regard.
+16. Pregnant or lactating females;
+17. Inability to swallow intact tablets;
+18. Previously identified allergy or hypersensitivity to components of the study treatment formulations;
+19. Diagnosis of another malignancy within 2 years before the first dose of study treatment, except for superficial skin cancers, or localized, low grade tumors deemed cured and not treated with systemic therapy;","12-Week Progression Free Survival","Academic Thoracic Oncology Medical Investigators Consortium",TRUE
+"NCT07619859","Impact of Fusobacterium Nucleatum on Response to Anti-EGFR Therapy in Metastatic Colorectal Cancer","ACTIVE_NOT_RECRUITING","2024-07-05","2028-06","OBSERVATIONAL",NA,500,"Metastatic Colorectal Cancer (CRC)",NA,"Inclusion Criteria:
+
+* Histologically confirmed diagnosis of metastatic (Stage IV) adenocarcinoma of the colon or rectum.
+* Received at least one cycle of anti-EGFR therapy (cetuximab or panitumumab), either as monotherapy or in combination regimens, regardless of the line of therapy.
+* Anti-EGFR therapy administered between January 2016 and December 2022.
+* Availability of formalin-fixed paraffin-embedded (FFPE) tumor tissue blocks (from primary tumor or metastatic site) stored in the institutional biobank, with adequate quality for molecular analysis
+
+Exclusion Criteria:
+
+* Primary tumor originating in sites other than the colon or rectum.
+* Presence of activating mutations in KRAS or NRAS genes.
+* Presence of BRAF gene mutation (except for patients who received anti-EGFR therapy combined with BRAF inhibitors, according to standard clinical practice for this subgroup).
+* Tumor histology other than adenocarcinoma.
+* Insufficient clinical or follow-up data in medical records for the evaluation of the study's primary endpoints","Objective Response Rate (ORR); Overall Survival (OS); Progression-Free Survival (PFS).","Barretos Cancer Hospital",FALSE
+"NCT03951389","INST 1204: PIK3CA Mutations as Biomarkers for Metastasis in Colon Cancer","COMPLETED","2012-05-22","2019-10-21","OBSERVATIONAL",NA,750,"Colon Cancer","Non-interventional","Inclusion Criteria:
+
+* Specimen from patients with stage II and stage III colon cancer.
+
+Exclusion Criteria:
+
+* Any other stage or type of disease outside of stage II and stage III colon cancer.","The best standardized method for high throughput DNA extraction and analysis from colon tumors of patients; The correlation between wild type PIK3CA, PIK3CA exon 9 and PIK3CA exon 20 mutations and developing of metastatic disease and overall colorectal patient survival","New Mexico Cancer Research Alliance",FALSE
+"NCT01704703","Study of FOLFIRI + Panitumumab Using Ultra-selection Technology of Patients With Stage IV Colorectal Cancer Refractory to Irinotecan Without Any Mutation on KRAS, PIK3Ca, BRAF and NRAS Genes Detected With Highly Sensitive Techniques","COMPLETED","2012-10","2016-07","INTERVENTIONAL","PHASE2",72,"Stage IV Colorectal Cancer","panitumumab; FOLFIRI","Inclusion Criteria:
+
+1. Competent to understand, sign and date an IEC-approved informed consent form.
+2. Men or women 18 years of age or older at the time the written informed consent is obtained.
+3. Histologically confirmed metastatic adenocarcinoma of the colon or rectum Wild-Type RAS (No mutation) with at least 1 measurable metastatic lesion following RECIST criteria v 1.1 and initially irresectable (non suitable for radical surgery at the inclusion time).
+4. Obtention of DNA from tumor tissue blocks sent to central lab (ICO) that is amenable for highly sensitive techniques
+5. Previous irinotecan based chemotherapy +/- bevacizumab for metastatic CCR during at least 6 weeks.
+6. Irinotecan based chemotherapy does not need to be the most recent chemotherapy administrated. There are no restrictions on numbers of treatments lines before study inclusion.
+7. Disease progression during irinotecan treatment or within 6 months after irinotecan treatment.
+8. Karnofsky status ≥ 70% .
+9. Adequate bone marrow, hepatic, renal and metabolic functions,
+
+   1. Adequate bone marrow function: neutrophils ≥ 1.5x109/ L; platelets ≥ 100x109/L; hemoglobin ≥ 9g/dL.
+   2. Hepatic functions as follows: total bilirubin count ≤ 1.5 x ULN; ALAT and ASAT ≤ 2.5 x ULN (≤ 5 x ULN in case of liver metastasis).
+   3. Renal function: creatinine clearance \> 50 ml/min (according Cockcroft y Gault formulae)
+   4. Metabolic functions: magnesium ≥ lower limit of normal (LIN)
+10. Life expectancy ≥ 3 months.
+
+Exclusion Criteria:
+
+1. Prior malignant tumor in the last 5 years, except a history of basal cell carcinoma of the skin or pre-invasive cervical cancer.
+2. Unresolved toxicities from prior systemic therapy and/or radiotherapy that, in the opinion of the investigator, does not qualify the patient for inclusion.
+3. Documented or suspected central nervous system metastases.
+4. Any previous antitumoral treatment (chemotherapy, hormonal therapy, radiation treatment, surgery, immunotherapy, biologic therapy) ≤ 28 days before study inclusion.
+5. Significant cardiovascular disease including unstable angina or myocardial infarction within 12 months before initiating study treatment or a history of ventricular arrhythmia.
+6. Prior anti-EGFr antibody therapy (eg, Cetuximab) or treatment small molecule EGFr tyrosine kinase inhibitors (eg, Erlotinib). Subjects who discontinue their first dose of anti-EGFR therapy (Cetuximab) because of an infusion reaction may participate in this clinical trial.
+7. Paraffin-embedded tissue or unstained tumor slides from primary or metastatic tumor not available or quality ADN not available for biomarker determination by highly sensitive techniques.
+8. History of interstitial pneumonitis or pulmonary fibrosis or evidence of interstitial pneumonitis or pulmonary fibrosis.
+9. Treatment for systemic infection within 14 days before study inclusion.
+10. Acute or sub-acute intestinal occlusion and /or active inflammatory bowel disease or other bowel disease causing chronic diarrhoea (defined as \> 4 loose stools per day).
+11. History of Gilbert's syndrome or dihydropyrimidine deficiency.
+12. History of any medical condition that may increase the risks associated with study participation or may interfere with the interpretation of the study results.
+13. Known positive test for human immunodeficiency virus infection, hepatitis C virus, and chronic active hepatitis B infection.
+14. Subject allergic to the ingredients of the study medication or to Staphylococcus protein A.
+15. Any co-morbid disease that would increase risk of toxicity.
+16. Any kind of disorder that compromises the ability of the subject to give written informed consent and/or comply with the study procedures.
+17. Subject who is pregnant or breast feeding.
+18. Surgery (excluding diagnostic biopsy or central venous catheter placement) ≤ 28 days prior study inclusion.
+19. Woman or man of childbearing potential not consenting to use adequate contraceptive precautions.
+20. Subject unwilling or unable to comply with study requirements.
+21. Psychological, familial, sociological, or geographical condition potentially hampering compliance with the study protocol and follow-up schedule.","Objective response rate (TRO)","Spanish Cooperative Group for the Treatment of Digestive Tumours (TTD)",FALSE
+"NCT04224779","Liquid Biopsies and IMAging for Improved Cancer Care","ACTIVE_NOT_RECRUITING","2021-02-18","2027-05","INTERVENTIONAL","NA",16,"Rectal Cancer","Biological collection","Inclusion Criteria:
+
+1. Age ≥ 18 years old
+2. Histologically-confirmed diagnosis of adenocarcinoma of the rectum
+3. Distal part of the tumour within 2 to 12 cm of the anal margin
+4. Candidate for Neoadjuvant chemotherapy (NAT)
+5. Measurable disease (using the Recist criteria v1.1)
+6. Eastern Cooperative Oncology Group (ECOG) performance status 0-1
+7. General condition considered suitable for radical pelvic surgery
+8. Adequate bone marrow, hepatic and renal function
+9. Willing to participate to the study, and able to give informed consent and to comply with the treatment and follow-up schedules
+10. Patient being able to follow all the treatment as well as the follow-ups planned in this study
+
+Exclusion Criteria:
+
+1. Patient with metastatic disease
+2. Symptomatic cardiac or coronary insufficiency
+3. Severe renal insufficiency
+4. Progressive active infection or any other severe medical condition
+5. Other cancer treated within the last 5 years except in situ cervical carcinoma or basocellular/ spinocellular carcinoma
+6. Pregnant or breast-feeding woman
+7. Unaffiliated patient to French Social Protection System
+8. Persons deprived of liberty or under guardianship or incapable of giving consent
+9. Any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol or follow-up schedule","Area under the Receiver Operating Characteristic (ROC) curve of total cfDNA (defined as circulating cell-free DNA in plasma) percent change between the baseline sample (T1) and the sample at the end of the neo-adjuvant treatment (T3)","Institut du Cancer de Montpellier - Val d'Aurelle",FALSE
+"NCT07897721","A Study to Learn About the Study Medicine Called PF-08165784 in People With PIK3CA-Mutated Advanced or Metastatic Solid Tumors","RECRUITING","2026-11-09","2032-03-21","INTERVENTIONAL","PHASE1",268,"Advanced Breast Cancer; Advanced or Metastatic Breast Cancer; Metastatic Breast Cancer (HR+/ HER2-); Metastatic Colorectal Adenocarcinoma","PF-08165784; Fulvestrant; Atirmociclib; Cetuximab; Letrozole","Inclusion Criteria:
+
+* 18 years of age or older
+* Advanced or metastatic cancer of the breast or colon Part 1A, IB, and 1C: HR+/HER2- advanced or metastatic breast cancer with disease progression after at least 1 line of treatment with an endocrine therapy and CDK4/6 inhibitor in the advanced or metastatic setting and received no more than 1 line of prior cytotoxic and/or 1 line of prior ADC therapy in the metastatic setting Part 1D: Metastatic or advanced colorectal cancer with at least having received chemotherapy and/or targeted therapy if appropriate Part 2A: HR+/HER2- advanced or metastatic breast cancer with no prior systemic therapy or chemotherapy for advanced or metastatic disease
+* PIK3CA mutation
+* Archived tumor specimen or fresh tumor biopsy
+* Measurable disease
+* ECOG performance status 0 or 1
+
+Exclusion Criteria:
+
+* Active or clinically significant dermatologic conditions
+* Active malignancy within 3 years prior to enrollment
+* Advanced/metastatic, symptomatic, visceral spread, that are at risk of life-threatening complications in the short term
+* Major surgery or radiation therapy within 3 weeks prior to study entry
+* Prior irradiation to \>25% of the bone marrow
+* Active or history of pneumonitis/interstitial lung disease requiring corticosteroids
+* Unmanageable ascites
+* Prior treatment with PI3K/AKT/mTOR pathway inhibitors may be permitted in certain study cohorts and excluded in others, as specified by the study protocol.
+* Renal impairment
+* Hepatic dysfunction
+* Hematologic abnormalities
+* Uncontrolled diabetes
+* Cardiac abnormalities
+* Active or history of clinically significant GI or inflammatory GI disease
+* Other unacceptable abnormalities or prohibited therapies as defined by protocol","Part 1 (Dose Escalation): Number of participants with Dose-Limiting Toxicities (DLT); Part 1 (Dose Escalation): Incidence of Adverse Events (AEs); Part 1 (Dose Escalation): Number of participants with laboratory abnormalities; Part 2 (Dose Expansion): Objective Response Rate (ORR)","Pfizer",FALSE
+"NCT04976439","Patogenic Mutation in 5 Genes","COMPLETED","2021-05-01","2021-06-14","OBSERVATIONAL",NA,22,"Colorectal Cancer; APC Gene Mutation; TP53 Gene Mutation; PIK3CA Gene Mutation; KRAS Mutation-Related Tumors; MLH1 Gene Mutation","co-occuring mutation","Inclusion Criteria:
+
+* FFPE samples fullfilling purity criterion and pass quality control
+
+Exclusion Criteria:
+
+* none","Description of clinical characteristics; Description of tumor nature; Description of survival","Dr Cipto Mangunkusumo General Hospital",FALSE
+"NCT01802320","Akt Inhibitor MK2206 in Treating Patients With Previously Treated Colon or Rectal Cancer That is Metastatic or Locally Advanced and Cannot Be Removed by Surgery","COMPLETED","2013-03","2015-08-05","INTERVENTIONAL","PHASE2",18,"Colon Mucinous Adenocarcinoma; Colon Signet Ring Cell Adenocarcinoma; Rectal Mucinous Adenocarcinoma; Rectal Signet Ring Cell Adenocarcinoma; Recurrent Colon Carcinoma; Recurrent Rectal Carcinoma; Stage IIIA Colon Cancer; Stage IIIA Rectal Cancer; Stage IIIB Colon Cancer; Stage IIIB Rectal Cancer; Stage IIIC Colon Cancer; Stage IIIC Rectal Cancer; Stage IVA Colon Cancer; Stage IVA Rectal Cancer; Stage IVB Colon Cancer; Stage IVB Rectal Cancer","Akt Inhibitor MK2206; Laboratory Biomarker Analysis; Pharmacological Study","Inclusion Criteria:
+
+* Patients must have histologically confirmed, radiologically measurable metastatic or locally advanced unresectable colorectal adenocarcinoma that is amenable to image-guided biopsy; disease in previously radiated regions may not be considered measurable unless there has been demonstrated progression in the lesion
+* Patients must have progressed on or been intolerant to a fluoropyrimidine-based chemotherapy regimen; there is no limit on the number of prior treatment regimens permitted
+* Eastern Cooperative Oncology Group (ECOG) performance status =\< 1 (Karnofsky \>= 70%)
+* Life expectancy of greater than 12 weeks
+* Leukocytes \>= 3,000/mcL
+* Absolute neutrophil count \>= 1,500/mcL
+* Platelets \>= 100,000/mcL
+* Total bilirubin =\< institution upper limit of normal
+* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \[SGOT\]) =\< 2.5 X institutional upper limit of normal or =\< 5 X institutional upper limit of normal for patients with known liver metastasis
+* Creatinine =\< institution upper limit of normal OR creatinine clearance \>= 60 mL/min/1.73 m\^2 for patients with creatinine levels above institutional normal
+* Women of child-bearing potential and men must agree to use adequate contraception (double barrier method of birth control; abstinence) prior to study entry, for the duration of study participation, and 4 months after completion of MK-2206 administration; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and 4 months after completion of MK-2206 administration
+* Patients must be able to swallow whole tablets; nasogastric or gastrostomy (G) tube administration is not allowed; tablets must not be crushed or chewed
+* Ability to understand and the willingness to sign a written informed consent document
+* Tumor must be wild type for the v-Ki-ras2 Kirsten rat sarcoma viral oncogene homolog (KRAS) and BRAF oncogenes, and must have known PIK3CA, AKT mutation status and PTEN expression status
+
+Exclusion Criteria:
+
+* Patients who have had chemotherapy or radiotherapy within 4 weeks (6 weeks for nitrosoureas or mitomycin C) prior to entering the study; if the patient has residual toxicity from prior treatment, toxicity must be =\< grade 1 (or =\< grade 2 for peripheral neuropathy and/or alopecia)
+* Patients who are receiving or have received any other investigational agents within 30 days of study day 1, or who have previously received MK-2206 at any time
+* Patient has known active central nervous system (CNS) metastases and/or carcinomatous meningitis; however, patients with CNS metastases who have completed a course of therapy would be eligible for the study provided they are clinically stable for at least 1 month prior to entry as defined as:
+
+  * No evidence of new or enlarging CNS metastasis
+  * Off steroids that are used to minimize surrounding brain edema
+* History of allergic reactions attributed to compounds of similar chemical or biologic composition to MK-2206
+* Patients receiving any medications or substances that are inhibitors or inducers of cytochrome P450, family 3, subfamily A, polypeptide 4 (CYP450 3A4) are ineligible
+* Patients with diabetes or in risk for hyperglycemia should not be excluded from trials with MK-2206, but the hyperglycemia should be well controlled on oral agents before the patient enters the trial
+* Cardiovascular baseline corrected QT by Fridericia's (QTcF) \> 450 msec (male) or QTcF \> 470 msec (female) will exclude patients from entry on study
+* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements
+* Pregnant women are excluded from this study; breastfeeding should be discontinued if the mother is treated with MK-2206
+* Human immunodeficiency virus (HIV)-positive patients on combination antiretroviral therapy are ineligible
+* No other prior malignancy is allowed except for the following: adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, adequately treated stage I or II cancer from which the patient is currently in complete remission, or any other cancer from which the patient has been disease free for five years","Overall Response Rate (CR+PR) Evaluated Using Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1","National Cancer Institute (NCI)",TRUE
+"NCT02171286","The Oncopanel Pilot (TOP) Study","COMPLETED","2014-10","2017-03","OBSERVATIONAL",NA,432,"Colorectal Cancer Metastatic; Advanced Non-Small Cell Lung Carcinoma; Advanced Melanoma; Gastrointestinal Stromal Tumors; Patients With Diagnosed Malignancies Being Considered for Clinical Trials",NA,"Patients with archival tumor tissue and a known history of invasive malignancies are eligible if they meet one or more of the following criteria:
+
+* Advanced colorectal cancer and eligible for standard KRAS testing,
+* Advanced non-small cell lung cancer and eligible for standard EGFR testing,
+* Advanced melanoma and eligible for standard BRAF testing,
+* Gastrointestinal stromal tumors (GISTs) eligible for standard c-KIT and PDGFRA testing,
+* Being considered for potential eligibility in clinical trial.","Number of days between receipt of archival tumour tissue and generation of the OncoPanel Report","British Columbia Cancer Agency",FALSE
+"NCT03317119","Trametinib and Trifluridine and Tipiracil Hydrochloride in Treating Patients With Colon or Rectal Cancer That is Advanced, Metastatic, or Cannot Be Removed by Surgery","COMPLETED","2018-04-11","2023-07-14","INTERVENTIONAL","PHASE1",26,"Metastatic Colon Carcinoma; Metastatic Colorectal Carcinoma; Metastatic Rectal Carcinoma; RAS Family Gene Mutation; Stage III Colon Cancer AJCC v7; Stage III Colorectal Cancer AJCC v7; Stage III Rectal Cancer AJCC v7; Stage IIIA Colon Cancer AJCC v7; Stage IIIA Colorectal Cancer AJCC v7; Stage IIIA Rectal Cancer AJCC v7; Stage IIIB Colon Cancer AJCC v7; Stage IIIB Colorectal Cancer AJCC v7; Stage IIIB Rectal Cancer AJCC v7; Stage IIIC Colon Cancer AJCC v7; Stage IIIC Colorectal Cancer AJCC v7; Stage IIIC Rectal Cancer AJCC v7; Stage IV Colon Cancer AJCC v7; Stage IV Colorectal Cancer AJCC v7; Stage IV Rectal Cancer AJCC v7; Stage IVA Colon Cancer AJCC v7; Stage IVA Colorectal Cancer AJCC v7; Stage IVA Rectal Cancer AJCC v7; Stage IVB Colon Cancer AJCC v7; Stage IVB Colorectal Cancer AJCC v7; Stage IVB Rectal Cancer AJCC v7","Laboratory Biomarker Analysis; Trametinib; Trifluridine and Tipiracil Hydrochloride","Inclusion Criteria:
+
+* All subjects must have the ability to understand and the willingness to sign a written informed consent
+* All patients must be able to take oral medications
+* All patients must be deemed by investigator to have the initiative and means to be compliant with the study protocol (treatment and follow-up)
+* Eastern Cooperative Oncology Group (ECOG) performance status =\< 2
+* Pathologically confirmed advanced, unresectable, or metastatic colon or rectal cancer who have had intolerance to or progression after a fluoropyrimidine, oxaliplatin, irinotecan, and cetuximab or panitumumab in the event of wild-type RAS/BRAF tumors
+
+  * Of note, prior bevacizumab or regorafenib exposure is not mandated as some patients are deemed poor candidates for anti-angiogenesis therapy and never receive these agents
+* Tumors must have undergone expanded molecular profiling with a Clinical Laboratory Improvement Act (CLIA)-certified platform that evaluates, at a minimum, RAS, PIK3CA, PTEN and BRAF mutations status
+* Documented RAS-mutated tumor without activating PIK3CA mutations or PTEN mutation (loss of PTEN or silencing)
+* Measurable disease by RECIST 1.1 guidelines
+* Last chemotherapy at least 3 weeks from initiation of study treatment
+* No investigational agents within 4 weeks from initiation of study treatment
+* Negative serum or urine beta-human chorionic gonadotropin (HcG) test (female patient of childbearing potential only) performed within 72 hours of prior to first study dose
+* Absolute neutrophil count (ANC) \>= 1500/mm\^3 (to be performed within 28 days prior to day 1 of protocol therapy)
+
+  * NOTE: Growth factor is not permitted within 14 days of ANC assessment unless cytopenia is secondary to disease involvement
+* Platelets \>= 75,000/mm\^3 without transfusions (to be performed within 28 days prior to day 1 of protocol therapy)
+* Hemoglobin (Hgb) \>= 8 g/dL without transfusions (to be performed within 28 days prior to day 1 of protocol therapy)
+* Total serum bilirubin \< upper limit of normal (ULN) (to be performed within 28 days prior to day 1 of protocol therapy)
+* Aspartate aminotransferase (AST) =\< 2.5 x ULN if no liver metastases or =\< 5 x ULN if liver metastases (to be performed within 28 days prior to day 1 of protocol therapy)
+* Alanine aminotransferase (ALT) =\< 2.5 x ULN if no liver metastases or =\< 5 x ULN if liver metastases (to be performed within 28 days prior to day 1 of protocol therapy)
+* Creatinine \< 1.5 x ULN or creatinine clearance of \>= 60 mL/min per the Cockcroft-Gault formula (to be performed within 28 days prior to day 1 of protocol therapy)
+* Female of childbearing potential: negative urine or serum pregnancy test (to be performed within 28 days prior to day 1 of protocol therapy)
+
+  * If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required
+* Corrected QT (QTc) interval =\< 480 ms (12 lead-electrocardiography \[ECG\]) (to be performed within 28 days prior to day 1 of protocol therapy)
+* Left ventricular ejection fraction \>= 50% as determined by multigated acquisition (MUGA) scan or echocardiogram (to be performed within 28 days prior to day 1 of protocol therapy)
+* Normal eye examination (to be performed within 28 days prior to day 1 of protocol therapy)
+* Women of childbearing potential must use highly effective methods of contraception throughout the study and for 4 months after study drug discontinuation
+* Sexually active men must use a condom during intercourse while taking study drug and for 60 days after study drug discontinuation; a condom is required for vasectomized men to prevent delivery of study drug via seminal fluid
+
+Exclusion Criteria:
+
+* Prior chemotherapy, biologic, targeted, or radiotherapy within 3 weeks prior to entering study or not recovered from grade \>= 2 adverse events (AEs) due to agents administered more than 4 weeks earlier (except alopecia or neuropathy)
+* Prior MEK inhibitor or prior TAS-102 therapy
+* Use of other investigational drugs
+* History or current evidence of retinal vein occlusion (RVO) or current risk factors for RVO (e.g., uncontrolled glaucoma or ocular hypertension, history of hyperviscosity, or hypercoagulability syndromes)
+* History of retinal degenerative disease
+* History of Gilbert's syndrome
+* Previous or concurrent malignancy with the following exceptions:
+
+  * Adequately treated basal cell or squamous cell carcinoma of skin with adequate wound healing prior to study entry
+  * In situ carcinoma of the cervix treated curatively and without evidence of recurrence
+  * Primary malignancy completely resected and in complete remission \>= 1 year
+* History of acute coronary syndromes (including myocardial infarction, unstable angina, coronary artery bypass graft, coronary angioplasty, or stenting) \< 6 months prior to screening
+* Impaired cardiovascular function or clinically significant cardiovascular disease including any of the following: symptomatic congestive heart failure, clinically significant cardiac arrhythmias and/or conduction abnormalities \< 6 months prior to screening except for atrial fibrillation and paroxysmal supraventricular tachycardia
+* Uncontrolled arterial hypertension despite appropriate medical therapy (systolic blood pressure \> 160 or diastolic blood pressure \> 100)
+* Neuromuscular disorders associated with elevated creatine kinase (CK, e.g., inflammatory myopathies, muscular dystrophy, amyotrophic lateral sclerosis, or spinal muscular atrophy)
+* Started or planning to start on strenuous exercise regimen after first dose of study treatment (i.e., muscular activities, such as strenuous exercise, that can result in significant increase in plasma CK levels should be avoided while on trametinib treatment)
+* Gastrointestinal (GI) disease or impairment of GI function (e.g., active ulcerative disease, uncontrolled nausea, vomiting, or diarrhea, malabsorption syndrome, or small bowel resection)
+* Prior major surgery =\< 3 weeks before study drug or not recovered from side effects of such procedure
+* Ongoing grade \>= 3 neuropathy
+* Known hypersensitivity to any components of study drugs
+* Prior intolerance to a fluoropyrimidine
+* Any other condition that would, in the investigator's judgement, contraindicate the patient's participation in the clinical study due to safety concerns with clinical study procedures (e.g., infection/inflammation, intestinal obstruction, unable to swallow medications, social/psychological issues, etc.)
+* Prospective participants who, in the opinion of the investigator, may not be able to comply with all study procedures (including compliance issues related to feasibility/logistics)","Maximum tolerated dose defined for the combination of trametinib, and Trifluridine and Tipiracil Hydrochloride (TAS?102) as the highest dose level at which 0-1 out of 6 patients experience dose limiting toxicities","City of Hope Medical Center",FALSE
+"NCT00730158","A Phase II Multicenter, Randomized, Placebo Controlled, Double Blinded Clinical Study of KD018 as a Modulator of Irinotecan Chemotherapy in Patients With Metastatic Colorectal Cancer","COMPLETED","2008-12","2018-06","INTERVENTIONAL","PHASE2",33,"Colorectal Neoplasms","KD018; Irinotecan; Placebo","Inclusion Criteria:
+
+1. Patients with histologically confirmed metastatic colorectal cancer (mCRC), who have received and/or progressed on a prior oxaliplatin-based chemotherapy regimen.
+2. Patients must have been off of chemotherapy for at least 4 weeks prior to signing the informed consent/start of screening.
+3. Patients with wild-type or mutant KRAS mCRC.
+4. At least one measurable lesion by RECIST 1.1.
+5. ECOG PS Performance Status 0-2.
+6. Must be \>/=18 years of age.
+7. Expected survival of at least 6 months.
+8. Women of child-bearing potential (i.e., women who are pre-menopausal or not surgically sterile) must use acceptable contraceptive methods (abstinence, intrauterine device \[IUD\], oral contraceptive or double barrier device), and must have a negative serum or urine pregnancy test within 1 week prior to beginning treatment on this trial. Nursing patients are excluded. Sexually active men must also use acceptable contraceptive methods. Pregnant and nursing patients are excluded because the effects of the combination of KD018 and irinotecan on a fetus or nursing child are unknown.
+9. Must be able and willing to give written informed consent.
+10. Patients must have the following clinical laboratory values:
+
+    1. ANC count \>/= 1,500/ mm3.
+    2. Platelets \>/= 100,000/ mm3.
+    3. Hemoglobin \>/= 9 gm/dL (may be corrected by transfusion).
+11. Evidence of adequate hepatic function, Bilirubin \< 1.5 x upper limit of normal (ULN) AST \</= 2.5 x ULN or ALT \</= 2.5 x ULN (Note, if both AST and ALT are done, both must be \</= 2.5 x ULN) OR AST \</= 5.0 x ULN or ALT \</= 5.0 x ULN is acceptable if liver has tumor involvement. (Note, if both AST and ALT are done, both must be \</= 5.0 x ULN)
+12. Serum creatinine \</=2 x ULN
+13. Serum potassium within institutional limits of normal (may be corrected with potassium repletion).
+
+Exclusion Criteria:
+
+1. Continued treatment with bevacizumab with documented evidence of disease progression on a bevacizumab-containing regimen.
+2. Uncontrolled or symptomatic brain metastasis.
+3. Serious concomitant systemic disorders (e.g., active infection) that, in the opinion of the investigator, would compromise the safety of the patient or compromise the patient's ability to complete the study.
+4. Unwilling or unable to follow protocol requirements or to give informed consent.
+5. No treatment with cytotoxic or biologic agents within the 4 weeks prior to beginning treatment on this study (6 weeks for mitomycin or nitrosoureas). At least 4 weeks must have elapsed from any prior surgery, radiation, hormonal or other drug therapy for their cancer.
+6. Known HIV positivity, as safety in this patient population has not been assessed.
+7. Presence of metastatic disease that, in the opinion of the investigator, would require palliative treatment within 4 weeks of enrollment.
+8. Altered mental status precluding understanding of the informed consent process and/or completion of the necessary studies.
+9. Pregnant or breast-feeding women.
+10. Men and women of childbearing age and potential, who are not willing to use effective contraception.
+11. Major surgery within the previous 4 weeks.
+12. Patients taking concurrent medications of any kind which are strong inducers or inhibitors of CYP3A4.
+13. Patients previously treated with an irinotecan-containing regimen.","Proportion of Participants With Grade 2-4 Toxicities","Edward Chu, MD",TRUE
+"NCT01108107","Neoadjuvant Treatment of Colon Cancer","COMPLETED","2010-04","2015-03","INTERVENTIONAL","PHASE2",76,"Colon Cancer","Oxaliplatin; Capecitabine; Oxaliplatin; Capecitabine; Panitumumab","Inclusion Criteria:
+
+* Histologically verified locally advanced T3 or T4 colon cancer assessed by CT scan
+* Analysis of KRAS, BRAF, PIK3CA
+* Age ≥18 år
+* Performance status ≤ 2
+* Hematology
+
+  * ANC ≥ 1.5x10\^9/l. Thrombocytes ≥ 100x10\^9/l.
+* Biochemistry
+
+  * Bilirubinaemia ≤ 3 x UNL. ALAT ≤ 5 x UNL
+* Consent to translational research
+* Fertile women must present a negative pregnancy test and use secure birth control during and 3 months after treatment.
+* Written and orally informed consent.
+
+Exclusion Criteria:
+
+* Clinically significant cardiovascular disease (including myocardial infarction, unstable angina, symptomatic congestive heart failure, serious uncontrolled cardiac arrhythmia) ≤ 1 year before enrollment, active severe infections or other concurrent disease.
+* Peripheral neuropathy NCI grade \>1
+* Other malignant disease within 5 years prior to enrollment, except basal cell squamous carcinoma of the skin and cervical carcinoma-in-situ
+* Other investigational treatment within 30 days prior to treatment start
+* History of interstitial lung disease e.g. pneumonitis or pulmonary fibrosis or evidence of interstitial lung disease on baseline chest CT scan.
+* Bleeding tumors
+* Hypersensitivity to one or more of the substances","The frequency of patients requiring adjuvant chemotherapy based on the histological evaluation of the preparation from the operation.","Vejle Hospital",FALSE
+"NCT00897429","Studying Tissue Samples From Patients With Stage II Colon Cancer Treated on Clinical Trial CLB-9581","COMPLETED","2007-07","2019-02","OBSERVATIONAL",NA,2059,"Colorectal Cancer","laboratory biomarker analysis","Inclusion Criteria:
+
+* Registration to CALGB 9581 or 89803
+* Samples present within the CALGB Pathology Coordinating Office (PCO) or at the institutions providing treatment that are sufficient to meet study aims
+* Institutional Review Board (IRB) review and approval at the institution where the laboratory work will be performed is required
+* CALGB does not require that a separate consent form be signed for this study:
+
+  * The subject population to be studied in this protocol includes patients selected from either of the following CALGB treatment protocols: CALGB 9581 or 89803; all such patients have signed (or will sign) a written informed consent document meeting all federal, state, and institutional guidelines as part of entry into those trials
+  * All samples to be studied are obtained and stored as part of the patient's respective treatment trial; the material and data obtained from the patient's protocol record will be used to obtain appropriate clinical information; in no instance will the patient be contacted directly
+  * There should be no physical, psychological, social, or legal risks associated with this study; no invasive procedures are recommended or requested
+  * All appropriate and necessary procedures will be utilized to maintain confidentiality; all patients who have had samples submitted for analysis will have their CALGB study number used to identify specimens
+  * This study does not require direct patient contact and no specific risk or benefits to individuals involved in the trial are anticipated; it is likely, however, that the information gained will substantially help similar patients in the future","Analyses of molecular models among patients who completed the diet and lifestyle questionnaire and who provided tumor blocks for analyses (B1); Proportion of patients who are cancer recurrence-free and alive at 4 years, approximating 4-year disease-free survival for the cohort to be 65% (B1); Influence of energy balance on tumor with specific molecular features (B1); Influence of medications on tumors with specific molecular features (B1); Detection of clones associated with overall survival (OS) (B2); Recurrence-free interval (RFI) (B3); Clinical validation of the GHI 12-gene recurrence score (B4); Clinical validation of the 15-gene second-generation recurrence score (B4); Determination of whether the methylated and silenced DNA repair genes, MLH1, WRN, or MGMT, or CIMP colorectal cancers are associated with OS (B5); Expression of newly identified prognostic biomarkers (LINE-1, PIK3CA, BRAF, FASN and VDR) on OS (B6); Cancer-specific mortality (B6)","Alliance for Clinical Trials in Oncology",FALSE
+"NCT01719380","Study of LGX818 and Cetuximab or LGX818, BYL719, and Cetuximab in BRAF Mutant Metastatic Colorectal Cancer","COMPLETED","2012-11-23","2019-02-12","INTERVENTIONAL","PHASE2",156,"Colorectal Cancer","LGX818; Cetuximab; BYL719","Inclusion Criteria:
+
+* Metastatic colorectal cancer
+* Progression after at least one prior standard of care regimen or be intolerant to irinotecan-based regimens
+* Life expectancy ≥ 3 months
+* ECOG performance status ≤ 2
+
+Exclusion Criteria:
+
+* Symptomatic or untreated leptomeningeal disease
+* Symptomatic brain metastasis
+* Patients with clinically manifested diabetes
+* Acute or chronic pancreatitis
+* Clinically significant cardiac disease
+
+Other protocol-defined inclusion/exclusion criteria may apply.","Phase 1b: Number of Participants With Incidence of Dose Limiting Toxicities (DLTs): Cycle 1; Phase 2: Progression Free Survival (PFS)","Pfizer",TRUE
+"NCT04495621","MEN1611 With Cetuximab in Metastatic Colorectal Cancer (C-PRECISE-01)","COMPLETED","2020-07-20","2024-02-27","INTERVENTIONAL","PHASE1; PHASE2",29,"Metastatic Colorectal Cancer","MEN1611; Cetuximab","Main Inclusion Criteria:
+
+* Histological documentation of adenocarcinoma of the colon or rectum.
+* Progression or recurrence following prior irinotecan, oxaliplatin, 5-fluorouracil (5-FU) and anti-epidermal growth factor receptor (EGFR) containing regimens for metastatic disease.
+* Best response according to Response Evaluation Criteria in Solid Tumours (RECIST) criteria to the last anti-EGFR containing regimen of partial response or stable disease for at least 4 months.
+* Measurable disease according to RECIST criteria.
+* N-K-RAS (exons 2, 3 and 4) and BRAF wild-type and PIK3CA mutated.
+* Eastern Cooperative Oncology Group performance status of 0 or 1.
+
+Main Exclusion Criteria:
+
+* Previous treatment with PI3K inhibitor.
+* Brain metastases, unless treated \>4 weeks before screening visit and only if clinically stable and not receiving corticosteroids.
+* National Cancer Institute Common Terminology Criteria for Adverse Events v5.0 Grade ≥2 diarrhea.
+* History of significant, uncontrolled or active cardiovascular disease.
+* Known active or uncontrolled pulmonary dysfunction.
+* Uncontrolled diabetes mellitus (glycated hemoglobin \>7%) and fasting plasma glucose \>126 milligrams/deciliter.
+* Known history of human immunodeficiency virus infection or active infection with hepatitis C virus or hepatitis B virus.
+* Concurrent chronic immunosuppressive treatment either with steroids or other immunosuppressive agents.","Phase 1b: Recommended Phase 2 Dose (RP2D) of MEN1611 in Combination With Cetuximab; Best Overall Response Rate (ORR) of MEN1611 in Combination With Cetuximab; Phase 1b: Number of Participants With DLTs for MEN1611","Menarini Group",TRUE
+"NCT06903039","NeoRes Study - Preoperative Chemotherapy in Colorectal Peritoneal Disease Prior to Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy (HIPEC)","COMPLETED","2019-03-21","2025-03-21","OBSERVATIONAL",NA,185,"Colorectal Cancer Metastatic; Peritoneal Metastases From Colorectal Cancer",NA,"Inclusion Criteria:
+
+* HIPEC MDK where extensive isolated peritoneal metastases are noted
+* Colorectal cancer
+* Decision during HIPEC MDT to start systemic conversion chemotherapy
+
+Exclusion Criteria:
+
+* Appendiceal cancer
+* Retroperitoneal lymph node metastases
+* Other systemic metastases (e.g. liver, lung, brain, bone etc)","Overall survival","Uppsala University",FALSE
+"NCT01312857","Study of Hepatic Arterial Infusion With Intravenous Irinotecan, 5FU and Leucovorin With or Without Panitumumab, in Patients With Wild Type RAS Who Have Resected Hepatic Metastases From Colorectal Cancer","COMPLETED","2011-03-07","2024-07-15","INTERVENTIONAL","PHASE2",75,"Metastatic Colorectal Cancer","panitumumab; Randomization to No Panitumumab","Inclusion Criteria:
+
+* History of histologically confirmed colorectal adenocarcinoma metastatic to the liver with no clinical or radiographic evidence of extrahepatic disease. Confirmation of diagnosis must be performed at MSKCC.
+* Completely resected hepatic metastases without current evidence of other metastatic disease.
+* Lab values ≤ 14 days prior to treatment start:
+* WBC ≥ 3.0 K/uL
+* ANC \> 1.5 K/uL
+* Platelets ≥ 100,000/uL
+* Creatinine \<1.5 mg/dL
+* HGB ≥ 9 gm/dL Renal function (≤ 14 days prior to treatment start).
+* Creatinine ≤1.5 mg/dL or creatinine clearance ≥ 50 mL/min calculated by the
+
+Cockcroft-Gault method as follows:
+
+* Male creatinine clearance = (140 -age in years) x (weight in Kg) / (serum Cr in mg/dl x 72)
+* Female creatinine clearance = (140 - age in years) x (weight in Kg) x 0.85 / (serum Cr in mg/dl x 72) (use of creatinine clearance per protocol based on chemotherapy regimen) Hepatic function, as follows: (≤ 14 days prior to treatment start)
+* Aspartate aminotransferase (AST) (≤ 5 x ULN)
+* Alanine aminotransferase (ALT) (≤ 5 x ULN)
+* Total Bilirubin ≤ 1.5 mg/dl
+* Magnesium ≥ lower limit of normal (≤ 48 hours prior to treatment start.)
+* Calcium ≥ lower limit of normal (≤ 48 hours prior to treatment start.)
+* Prior chemotherapy is acceptable if last dose given ≥ 3 weeks prior to registration to this study. \[Note: no chemotherapy to be given after resection of liver lesions prior to treatment on this study.\]
+* Any investigational agent is acceptable if administered ≤ 30 days before registration
+* KPS ≥ 60% (ECOG (or Karnofsky) performance status (preferably 0 or 1/≥ 60% for Karnofsky)
+* Histologically confirmed all RAS wild type.
+* Paraffin-embedded tumor tissue obtained from the primary tumor or metastasis (Prior to
+
+Exclusion Criteria:
+
+* Patients \< 18 years of age.
+* Prior radiation to the liver (Prior radiation therapy to the pelvis is acceptable if completed at least 4 weeks prior to registration.)
+* Active infection, ascites, hepatic encephalopathy.
+* Prior treatment with HAI FUDR.
+* Patients who have had prior anti EGFR antibody therapy inhibitors and who have not responded to this treatment will be excluded. However, patients who have responded to prior anti-EGFR therapy are eligible.)
+* Female patients who are pregnant or lactating - or planning to become pregnant within 6 months after the end of the treatment (female patients of child-bearing potential must have negative pregnancy test ≤ 72 hours before registration).
+* If a patient has any serious medical problems which may preclude receiving this type of treatment.
+* Patients with current evidence of hepatitis A, B, C (ie, active hepatitis)
+* Patients with history or known presence of primary CNS tumors, seizures not well controlled with standard medical therapy, or history of stroke will also be excluded.
+* History of allergic reactions attributed to compounds of similar chemical or biologic composition to Panitumumab.
+* Serious or non-healing active wound, ulcer, or bone fracture.
+* History of interstitial lung disease e.g. pneumonitis or pulmonary fibrosis or evidence of interstitial lung disease on baseline chest CT scan.
+* Patients who have a diagnosis of Gilbert's disease.
+* History of other malignancy, except:
+* Malignancy treated with curative intent and with no known active disease present for ≥ 3 years prior to registration and felt to be at low risk for recurrence by the treating physician
+* Adequately treated non-melanomatous skin cancer or lentigo maligna without evidence of disease
+* Adequately treated cervical carcinoma in situ without evidence of disease","Participants With Recurrence Free Survival for Colorectal Cancer Participants With Resected Liver Metastases","Memorial Sloan Kettering Cancer Center",TRUE
+"NCT07795528","Postoperative Circulating Tumor DNA Monitoring in Stage I-III Driver-Mutant Colon Adenocarcinoma","RECRUITING","2026-08-14","2030-12-31","OBSERVATIONAL",NA,392,"Colon Adenocarcinoma; Stage I Colon Cancer; Stage II Colon Cancer; Stage III Colon Cancer","Longitudinal ctDNA-MRD NGS testing at scheduled postoperative time points","Inclusion Criteria:
+
+1. Age 18-75 years, regardless of sex
+2. Pathologically confirmed colon adenocarcinoma, clinical stage I-III without preoperative endoscopic submucosal dissection (ESD) or endoscopic mucosal resection (EMR)
+3. Planned curative surgical resection, no prior anti-tumor therapy (chemotherapy, radiotherapy, targeted therapy) before surgery
+4. Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1
+5. Tumor tissue positive for at least one driver mutation among KRAS, NRAS, BRAF, PIK3CA
+6. Voluntary participation with signed written informed consent, good compliance with scheduled follow-up and blood collection.
+
+Exclusion Criteria:
+
+1. Received neoadjuvant chemotherapy, radiotherapy or targeted therapy before surgery
+2. History of other malignant tumors (excluding non-adenomatous colorectal neoplasms)
+3. Pregnant or breastfeeding women
+4. Severe concurrent systemic diseases that interfere with long-term follow-up or short-term survival (uncontrolled severe infection, organ failure, mental disorders, or other serious conditions)
+5. Abnormal laboratory values or social/family factors judged by investigator to impede sample collection and follow-up
+6. Simultaneous participation in other interventional clinical trials with mandatory assigned postoperative treatment regimen","Correlation between postoperative ctDNA-MRD status and Recurrence-Free Survival (RFS)","Ruijin Hospital",FALSE
+"NCT02861300","CB-839 + Capecitabine in Solid Tumors and Fluoropyrimidine Resistant PIK3CA Mutant Colorectal Cancer","COMPLETED","2016-09-12","2023-01-10","INTERVENTIONAL","PHASE1; PHASE2",50,"Colorectal Cancer; Colon Cancer; Rectal Cancer; Solid Tumor","CB-839; Capecitabine","Inclusion Criteria:
+
+* Phase I
+
+  * Patients must have an advanced solid tumors for whom there are no remaining treatment options or colorectal patients who have progressed on front-line fluoropyrimidine containing therapy. Patients with colorectal cancer must have progressed on at least one line of fluoropyrimidine containing therapy. Receipt of either oxaliplatin or irinotecan in combination with a fluoropyrimidine is required in the front line setting for all colorectal cancer patients unless either of these agents are otherwise contraindicated in the opinion of the treating physician. Prior regorafenib or TAS-102 therapy is not required.
+  * Patients must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1
+  * Patients must have normal organ and marrow function as defined below:
+
+    * Hemoglobin ≥ 9.0 g/dl
+    * Leukocytes ≥ 3,000/mcL
+    * Absolute neutrophil count ≥ 1,500/mcL
+    * Platelet count ≥ 100,000/mcL
+    * Serum creatinine ≤ 1.5 X institutional upper limit of normal
+    * Total bilirubin ≤ 1.5mg/dL
+    * Aspartate Aminotransferase (AST) serum glutamic oxaloacetic transaminase (SGOT) ≤ 2.5 X institutional upper limit of normal
+    * Alanine Aminotransferase (ALT) serum glutamic pyruvic transaminase (SGPT) ≤ 2.5 x institutional upper limit of normal
+  * Patients must be able to swallow pills.
+  * Patients must have the ability to understand and the willingness to sign a written informed consent document.
+  * Female patients of childbearing potential must have a negative serum or urine pregnancy test within 3 days prior to the first dose of study drug and agree to use dual methods of contraception during the study and for a minimum of 3 months following the last dose of study drug. Post-menopausal females (\>45 years old and without menses for \>1 year) and surgically sterilized females are exempt from these requirements. Male patients must use an effective barrier method of contraception during the study and for a minimum of 3 months following the last dose of study drug if sexually active with a female of childbearing potential.
+* Phase II
+
+  * Patients must have histologically or cytologically confirmed, phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (PIK3CA) mutant metastatic colorectal cancer. PIK3CA status must be confirmed by tumor sequencing in a CLIA certified lab.
+  * Patients must have measurable disease according to Response Evaluation Criteria In Solid Tumors (RECIST) 1.1 criteria that is amenable to biopsy and be willing to undergo pre- and post-treatment tumor biopsies. Lesions to be biopsied do not have to be those used for measurement.
+  * Patients must have received and progressed on fluoropyrimidine or fluoropyrimidine based therapy. Receipt of either oxaliplatin or irinotecan in combination with a fluoropyrimidine is required in the front line setting unless either of these agents are otherwise contraindicated in the opinion of the treating physician in which case a fluoropyrimidine only may be used. Prior regorafenib or TAS-102 therapy is not required.
+  * Patients must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.
+  * Patients must have normal organ and marrow function as defined below:
+
+    * Hemoglobin ≥ 9.0 g/dl
+    * Leukocytes ≥ 3,000/mcL
+    * Absolute neutrophil count ≥ 1,500/mcL
+    * Platelet count ≥ 100,000/mcL
+    * Serum creatinine within normal institutional limits
+    * Total bilirubin ≤ 1.5 mg/dL
+    * AST (SGOT) ≤ 2.5 X institutional upper limit of normal
+    * ALT (SGPT) ≤ 2.5 x institutional upper limit of normal
+  * Patients must be able to swallow pills.
+  * Patients must have the ability to understand and the willingness to sign a written informed consent document.
+  * Female patients of childbearing potential must have a negative serum or urine pregnancy test within 3 days prior to the first dose of study drug and agree to use dual methods of contraception during the study and for a minimum of 3 months following the last dose of study drug. Post-menopausal females (\>45 years old and without menses for \>1 year) and surgically sterilized females are exempt from these requirements. Male patients must use an effective barrier method of contraception during the study and for a minimum of 3 months following the last dose of study drug if sexually active with a female of childbearing potential.
+
+Exclusion Criteria:
+
+* Both Phase I and Phase II
+
+  * Patients with ongoing toxicities \> grade 1 according to National Cancer Institute (NCI) Common Terminology Criteria For Adverse Events (CTCAE) Version 4.0 (excluding alopecia) due to prior anti-cancer therapy.
+  * Patients receiving any other investigational agents or whom have received recent treatment for colorectal cancer (radiation within the previous two weeks, chemotherapy or investigational therapy within the previous four weeks).
+  * Patients with untreated brain metastases/central nervous system disease will be excluded due to their poor prognosis and because they often develop progressive neurologic dysfunction that would confound the evaluation of neurologic and other adverse events.
+  * Patients with a history of allergic reactions attributed to or intolerance to compounds of similar chemical or biologic composition to either CB-839 or capecitabine. If capecitabine has been received previously, must have tolerated at least an equivalent dose to the dose to be administered at their assigned dose level.
+  * Patients who are unable to swallow pills or who have undergone surgery that prohibits the absorption of pills in the stomach.
+  * Patients with uncontrolled intercurrent illness including, but not limited to ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris or myocardial infarction within prior 6 months, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.
+  * Patients who are pregnant or breastfeeding will be excluded from the study.
+  * Patients known to be HIV positive who are not receiving anti-retroviral therapy will be excluded due to the marrow suppressive therapy involved in administration of the study treatment.","PHASE I: Recommended Dose for Phase II Study; PHASE II: Progression-free Survival (PFS)","David Bajor, MD",TRUE
+"NCT02465060","Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)","ACTIVE_NOT_RECRUITING","2015-08-17","2027-12-31","INTERVENTIONAL","PHASE2",6452,"Advanced Lymphoma; Advanced Malignant Solid Neoplasm; Bladder Carcinoma; Breast Carcinoma; Cervical Carcinoma; Colon Carcinoma; Colorectal Carcinoma; Endometrial Carcinoma; Esophageal Carcinoma; Exocrine Pancreas Carcinoma; Gastric Carcinoma; Glioma; Head and Neck Carcinoma; Hematopoietic and Lymphoid Cell Neoplasm; Kidney Carcinoma; Liver Carcinoma; Lung Carcinoma; Lymphoma; Malignant Uterine Corpus Neoplasm; Malignant Uterine Neoplasm; Melanoma; Multiple Myeloma; Ovarian Carcinoma; Prostate Carcinoma; Rectal Carcinoma; Recurrent Bladder Carcinoma; Recurrent Breast Carcinoma; Recurrent Cervical Carcinoma; Recurrent Colon Carcinoma; Recurrent Colorectal Carcinoma; Recurrent Esophageal Carcinoma; Recurrent Gastric Carcinoma; Recurrent Glioma; Recurrent Head and Neck Carcinoma; Recurrent Liver Carcinoma; Recurrent Lung Carcinoma; Recurrent Lymphoma; Recurrent Malignant Solid Neoplasm; Recurrent Malignant Uterine Corpus Neoplasm; Recurrent Melanoma; Recurrent Multiple Myeloma; Recurrent Ovarian Carcinoma; Recurrent Pancreatic Carcinoma; Recurrent Prostate Carcinoma; Recurrent Rectal Carcinoma; Recurrent Skin Carcinoma; Recurrent Thyroid Gland Carcinoma; Refractory Lymphoma; Refractory Malignant Solid Neoplasm; Refractory Multiple Myeloma; Skin Carcinoma; Thyroid Gland Carcinoma","Adavosertib; Afatinib; Afatinib Dimaleate; Binimetinib; Biopsy Procedure; Biospecimen Collection; Capivasertib; Computed Tomography; Copanlisib; Copanlisib Hydrochloride; Crizotinib; Cytology Specimen Collection Procedure; Dabrafenib; Dabrafenib Mesylate; Dasatinib; Defactinib; Defactinib Hydrochloride; Echocardiography Test; Erdafitinib; Fexagratinib; Ipatasertib; Laboratory Biomarker Analysis; Larotrectinib; Larotrectinib Sulfate; Magnetic Resonance Imaging; Multigated Acquisition Scan; Nivolumab; Osimertinib; Palbociclib; Pertuzumab; PI3K-beta Inhibitor GSK2636771; Radiologic Examination; Radionuclide Imaging; Relatlimab; Sapanisertib; Sunitinib Malate; Taselisib; Trametinib; Trastuzumab; Trastuzumab Emtansine; Ulixertinib; Vismodegib","Inclusion Criteria:
+
+* ELIGIBILITY CRITERIA FOR SCREENING BIOPSY (STEP 0)
+* Patients must be \>= 18 years of age. Because no dosing or adverse event data are currently available on the use of study investigational agents in patients \< 18 years of age, children are excluded from this study
+* Patients of childbearing potential must have a negative serum pregnancy test within 2 weeks prior to registration; patients that are pregnant or breast feeding are excluded; a patient of childbearing potential is anyone, regardless of whether they have undergone tubal ligation, who meets the following criteria:
+
+  * Has achieved menarche at some point
+  * Has not undergone a hysterectomy or bilateral oophorectomy; or
+  * Has not been naturally postmenopausal for at least 24 consecutive months (i.e., has had menses at any time in the preceding 24 consecutive months)
+* Patients must not expect to conceive or father children by using accepted and effective method(s) of contraception or by abstaining from sexual intercourse prior to study entry, for the duration of study participation, and for 4 months after completion of study; should a patient or partner of the patient become pregnant or suspect a pregnancy while participating in this study, the treating physician should be informed immediately
+* Patients must have histologically documented solid tumors or histologically confirmed diagnosis of lymphoma or multiple myeloma requiring therapy and meet one of the following criteria:
+
+  * Patients must have progressed following at least one line of standard systemic therapy and there must not be other approval/standard therapy available that has been shown to prolong overall survival (i.e. in a randomized trial against another standard treatment or by comparison to historical controls); patients who cannot receive other standard therapy that has been shown to prolong overall survival due to medical issues will be eligible, if other eligibility criteria are met; if the patient is currently receiving therapy, the clinician must have assessed that the current therapy is no longer benefitting the patient prior to enrolling on MATCH, regardless of whether it is considered standard OR
+  * Patients for whose disease no standard treatment exists that has been shown to prolong overall survival
+  * NOTE: No other prior malignancy is allowed except for the following:
+  * Adequately treated basal cell or squamous cell skin cancer
+  * In situ cervical cancer
+  * Adequately treated stage I or II cancer from which the patient is currently in complete remission
+  * Any other cancer from which the patient has been disease-free for 5 years
+* Patients must have measurable disease
+* Patients must meet the criteria below
+
+  * Tumor tissue for the confirmation of ""rare variant"" by the MATCH assay is to be submitted, preferably from the same time of collection as that used to determine patient candidacy for treatment arm assignment
+
+    * Registration to Step 0 must occur after stopping prior systemic anti-cancer therapy. There is no specific duration for which patients must be off treatment prior to registration to Step 0, as long as all eligibility criteria are met
+    * Patients may have received other non-targeted, immunotherapy or targeted treatment between the prior genetic testing at the outside lab and registration to Step 0. The decision to stop such treatment in favor of participation in MATCH, if no further clinical benefit is expected, is per the treating physician's discretion. Documentation of a lack of response to the prior treatment is not required in these cases
+    * Patients with an applicable ""rare variant"" must be able to meet the eligibility criteria for the appropriate subprotocols within 4 weeks following notification of treatment assignment
+    * Patient meets one of the following criteria:
+
+      * Patient is a candidate for Z1M based on local Clinical Laboratory Improvement Act (CLIA) assessment of mismatch repair deficiency (MMRd) by immunohistochemistry (IHC) or microsatellite instability (MSI) status by polymerase chain reaction (PCR), adequate tumor tissue is available for submission for mandatory central screening IHC and the patient will be able to meet the eligibility criteria for Z1M within 4 weeks following notification of treatment assignment OR
+      * The sites have received results from one of the designated outside laboratories indicating a ""rare variant"" that is an actionable Mutation of Interest (aMOI) for specific select subprotocols
+  * NOTE: There is no particular window of time after receiving the sequencing report notification of potential eligibility from an outside lab in which the patient must be registered to Step 0, but treatment slots will be assigned on a first come, first serve basis to those who do register to Step 0, and are not held for those notified of potential eligibility who do not register to Step 0
+  * NOTE: Treatment assignment (and the start of the associated deadline for Step 1 registration) may occur shortly after Step 0 registration. Note that certain ""rare variant"" arms require submission of archival tissue for central IHC testing to determine treatment assignment. For those arms, adequate tissue for the central IHC is required to be available for submission
+  * NOTE: Other potential aMOIs that would be eligibility criteria for ""NON RARE"" arms, as determined by the designated laboratories, are not applicable for this process in MATCH
+* Patient must not require the use of full dose coumarin-derivative anticoagulants such as warfarin; low molecular weight heparin is permitted for prophylactic or therapeutic use; factor X inhibitors are permitted
+
+  * NOTE: Warfarin may not be started while enrolled in the EAY131 study
+  * Stopping the anticoagulation for biopsy should be per site standard operating procedure (SOP)
+* Patients must have Eastern Cooperative Oncology Group (ECOG) performance status =\< 1 and a life expectancy of at least 3 months
+* Patients must not currently be receiving any other investigational agents
+* Patients must not have any uncontrolled intercurrent illness including, but not limited to:
+
+  * Symptomatic congestive heart failure (New York Heart Association \[NYHA\] classification of III/IV)
+  * Unstable angina pectoris or coronary angioplasty, or stenting within 6 months prior to registration to Step 0, 2, 4, 6
+  * Cardiac arrhythmia (ongoing cardiac dysrhythmias of National Cancer Institute \[NCI\] Common Terminology Criteria for Adverse Events \[CTCAE\] version \[v\]4 grade \>= 2)
+  * Psychiatric illness/social situations that would limit compliance with study requirements
+  * Intra-cardiac defibrillators
+  * Known cardiac metastases
+  * Abnormal cardiac valve morphology (\>= grade 2) documented by echocardiogram (ECHO) (as clinically indicated); (subjects with grade 1 abnormalities \[i.e., mild regurgitation/stenosis\] can be entered on study); subjects with moderate valvular thickening should not be entered on study
+  * NOTE: To receive an agent, patient must not have any uncontrolled intercurrent illness such as ongoing or active infection; patients with infections unlikely to be resolved within 2 weeks following screening should not be considered for the trial
+* Patients must be able to swallow tablets or capsules; a patient with any gastrointestinal disease that would impair ability to swallow, retain, or absorb drug is not eligible
+* Patients who are human immunodeficiency virus (HIV)-positive are eligible if:
+
+  * CD4+ cell count greater or equal to 250 cells/mm\^3
+  * If patient is on antiretroviral therapy, there must be minimal interactions or overlapping toxicity of the antiretroviral therapy with the experimental cancer treatment; for experimental cancer therapeutics with CYP3A/4 interactions, protease inhibitor therapy is disallowed; suggested regimens to replace protease inhibitor therapy include dolutegravir given with tenofovir/emtricitabine; raltegravir given with tenofovir and emtricitabine; once daily combinations that use pharmacologic boosters may not be used
+  * No history of non-malignancy acquired immune deficiency syndrome (AIDS)-defining conditions other than historical low CD4+ cell counts
+  * Probable long-term survival with HIV if cancer were not present
+* Any prior therapy, radiotherapy (except palliative radiation therapy of 30 gray \[Gy\] or less), or major surgery must have been completed \>= 4 weeks prior to start of treatment; all adverse events due to prior therapy have resolved to a grade 1 or better (except alopecia and lymphopenia) by start of treatment; palliative radiation therapy must have been completed at least 2 weeks prior to start of treatment; the radiotherapy must not be to a lesion that is included as measurable disease
+
+  * NOTE: Prostate cancer patients may continue their luteinizing hormone-releasing hormone (LHRH) agonist
+  * NOTE: For patients entering the study via the original screening process, patients may receive non-protocol treatment after biopsy (if clinically indicated) until they receive notification of results; however, lack of response must be documented prior to registration to Step 1; new non-protocol treatment will NOT be permitted as intervening therapy after registration to Step 0; the only intervening treatment permitted is prior therapy that the patient already received prior to Step 0 registration; the decision to stop the intervening non-protocol treatment will be left up to the treating physician if patient has an aMOI; however, patients will need to be off such therapy for at least 4 weeks before receiving any MATCH protocol treatment
+  * NOTE: For patients entering the study via a designated outside laboratory, no intervening systemic non-protocol treatment is permitted after Step 0 registration; all other eligibility requirements still apply to these patients, including the washouts for prior therapy noted above in this section, the time restrictions outlined, and the eligibility criteria for the intended subprotocol
+* Patients with brain metastases or primary brain tumors must have completed treatment, surgery or radiation therapy \>= 4 weeks prior to start of treatment
+* Patients must have discontinued steroids \>= 1 week prior to registration to Step 0 and remain off steroids thereafter, except as permitted; patients with glioblastoma (GBM) must have been on stable dose of steroids, or be off steroids, for one week prior to registration to treatment (Step 1, 3, 5, 7)
+
+  * NOTE: The following steroids are permitted (low dose steroid use is defined as prednisone 10 mg daily or less, or bioequivalent dose of other corticosteroid):
+
+    * Temporary steroid use: e.g. for CT imaging in setting of contrast allergy
+    * Low dose steroid use for appetite
+    * Chronic inhaled steroid use
+    * Steroid injections for joint disease
+    * Stable dose of replacement steroid for adrenal insufficiency or low doses for non-malignant disease
+    * Topical steroid
+    * Steroids required to manage toxicity related to study treatment, as described in the subprotocols
+    * Steroids required as pre- or post-chemotherapy medication for acceptable intervening chemotherapy
+
+      * NOTE: Steroids must be completed alongside last dose of chemotherapy
+* Leukocytes \>= 3,000/mcL (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* Absolute neutrophil count (ANC) \>= 1,500/mcL (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* Platelets \>= 100,000/mcL (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* NOTE: Patients with documented bone marrow involvement by lymphoma are not required to meet the above hematologic parameters, but must have a platelet count of at least 75,000/mcL and neutrophil count of at least 1,000/mcL
+* Total bilirubin =\< 1.5 x institutional upper limit of normal (ULN) (unless documented Gilbert's syndrome, for which bilirubin =\< 3 x institutional ULN is permitted) (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \[SGOT\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \[SGPT\]) =\< 2.5 x institutional ULN (up to 5 times ULN in presence of liver metastases) (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* Creatinine clearance \>= 45 mL/min/1.73 m\^2 for patients with creatinine levels above institutional ULN
+
+  * As defined by the Cockcroft-Gault equation (within 2 weeks prior to screening step registration and within 4 weeks prior to treatment step registration)
+* Patients must have an electrocardiogram (ECG) within 8 weeks prior to registration to screening step and must meet the following cardiac criteria:
+
+  * Resting corrected QT interval (QTc) =\< 480 msec
+
+    * NOTE: If the first recorded QTc exceeds 480 msec, two additional, consecutive ECGs are required and must result in a mean resting QTc =\< 480 msec; it is recommended that there are 10-minute (+/- 5 minutes) breaks between the ECGs
+  * The following only need to be assessed if the mean QTc \> 480 msec
+
+    * Check potassium and magnesium serum levels
+    * Correct any identified hypokalemia and/or hypomagnesemia and may repeat ECG to confirm exclusion of patient due to QTc
+    * For patients with heart rate (HR) 60-100 beats per minute (bpm), no manual read of QTc is required
+    * For patients with baseline HR \< 60 or \> 100 bpm, manual read of QT by trained personnel is required, with Fridericia correction applied to determine QTc
+    * Patient must not have hypokalemia (value \< institutional lower limit of normal)
+  * No factors that increase the risk of QTc prolongation or risk of arrhythmic events such as heart failure, congenital long QT syndrome, family history of long QT syndrome or unexplained sudden death under 40 years of age or any concomitant medication known to prolong the QT interval
+
+    * NOTE: Patient must be taken off prohibited medication prior to registration to the screening step (Step 0, 2, 4, 6) and remain off these medications thereafter, unless permitted on a subprotocol for the management of treatment related toxicity; patient must be off the drug for at least 5 half-lives prior to registration to the treatment step (Step 1, 3, 5, 7); the medication half-life can be found in the package insert for Food and Drug Administration (FDA) approved drugs
+* ELIGIBILITY CRITERIA FOR FIRST TREATMENT (STEP 1)
+* NOTE: For patients entering step 0 with assay results from outside laboratories, no systemic treatment is allowed after step 0 registration
+* As MATCH is designed to add additional subprotocols, implement limited expansions of accrual for certain subprotocols, and/or amend existing arm-specific eligibility criteria, some patients entering under the original screening method may be eligible to have their results rerun in MATCHbox, even if they did not match to a treatment initially or did not receive a treatment assignment due to a lack of available assignment slots; patients whose sequence results will be rerun through MATCHbox must also meet the following criteria:
+
+  * Samples must have been collected within 5 months of the activation of the addendum, as there is an additional month needed to get the patients on trial
+  * Patient has not had treatment within the 5 months that resulted in a PR or better after the performance of the screening assessment
+  * Patient must meet eligibility criteria, including performance status 1 or better and life expectancy of at least 3 months
+  * Patients must meet the eligibility requirements with the following exceptions:
+
+    * Patients may have received other non-targeted, immunotherapy or targeted treatment, which could be stopped in favor of returning to MATCH, if no response to the interim treatment has occurred and no further benefit is expected from this interim treatment, per the treating physician's discretion; documentation of a lack of response to the interim treatment is not required in these cases; however, the following restrictions apply:
+
+      * Enrollment onto another investigational therapeutic study is not permitted
+      * Patient cannot be responding to interim treatment, since the benefit of the MATCH treatment is unknown and may deprive patient of an effective treatment if it were given when a patient is responding to another treatment
+  * NOTE: Patients meeting these criteria will NOT be biopsied at this time point; instead, their step 0 results will be re-interrogated to determine if another treatment is available
+* ELIGIBILITY CRITERIA FOR SECOND SCREENING (STEP 2)
+* Patient's disease has progressed on Step 1 treatment or patient could not tolerate assigned treatment
+
+  * NOTE: PATIENTS ENTERING STEP 1 WITH A ""RARE VARIANT"" FROM AN ""OUTSIDE"" LAB ARE NOT ELIGIBLE FOR STEP 2
+* No response and progression (or inability to tolerate further treatment) occurred \< 6 months from start of step 1 treatment
+
+  * NOTE: Patients meeting these criteria will NOT be biopsied at this time point; instead, their step 0 MATCH assay results will be re-interrogated to determine if another treatment is available upon registration to this study step; it is not necessary to confirm the availability of another potential treatment assignment in advance; only aMOIs detected by the MATCH assay may be used for the determination of eligibility to a relevant subprotocol OR
+* Progression (or inability to tolerate further treatment) occurred after a (1) response OR (2) after \>= 6 months from start of step 1 treatment; patient must have tumor amenable to percutaneous biopsy and be willing and able to undergo a tumor biopsy or bone marrow aspirate for collection and submission of tumor tissue OR patient will be undergoing a procedure due to medical necessity during which the tissue may be collected for the central determination of the presence of one or more of the specific ""actionable"" mutations/amplifications of interest (aMOI); archived specimens cannot be accepted
+* Patients must meet eligibility criteria as defined in step 0
+* Patient must not have been assigned to step 1 treatment based on a ""rare variant"" determined by a designated outside laboratory
+* ELIGIBILITY CRITERIA FOR SECOND TREATMENT (STEP 3)
+* NOTE: If screening biopsy samples were submitted during step 2, patients may receive non-protocol treatment after biopsy (if clinically indicated) until they receive notification of results however, lack of response must be documented prior to registration to step 3; new non-protocol treatment will NOT be permitted as intervening therapy after registration to step 2; the decision to stop the intervening nonprotocol treatment will be left up to the treating physician if patient has an aMOI; waiting periods as described will apply
+* ELIGIBILITY CRITERIA FOR THIRD SCREENING (STEP 4)
+* Patient's disease has progressed on step 3 treatment or patient could not tolerate assigned treatment
+
+  * Patient must meet one of the following criteria:
+
+    * No response and progression (or inability to tolerate further treatment) occurred \< 6 months from start of step 3 (second) treatment AND a biopsy was performed at step 2 screening
+
+      * NOTE: Patients meeting these criteria will NOT be biopsied at this time point; instead, their latest MATCH assay results will be re-interrogated to determine if another treatment is available upon registration to this study step; it is not necessary to confirm the availability of another potential treatment assignment in advance OR
+    * Progression (or inability to tolerate further treatment) occurred on step 3 treatment and a biopsy was not performed at step 2 screening (due to presence of a","Objective response rate (ORR)","National Cancer Institute (NCI)",FALSE
+"NCT02124148","A Study of Prexasertib (LY2606368) With Chemotherapy or Targeted Agents in Participants With Advanced Cancer","COMPLETED","2014-06-18","2020-02-13","INTERVENTIONAL","PHASE1",167,"Neoplasm Metastasis; Colorectal Neoplasms; Breast Cancer","Prexasertib; Cisplatin; Cetuximab; G-CSF; Pemetrexed; Fluorouracil; LY3023414; Leucovorin","Inclusion Criteria:
+
+* Must be appropriate candidate for experimental therapy, as determined by investigator, after available standard therapies have failed
+* Have adequate organ function
+* Prior Therapies: Systemic treatments: must have discontinued previous systemic treatments for cancer and recovered from the acute effects of therapy. Participants must have discontinued mitomycin-C or nitrosourea therapy at least 42 days and have discontinued any cytotoxic therapies at least 28 days prior to study enrollment. Radiation therapy and surgery: must be completed at least 4 weeks before study enrollment
+* All parts except Part B, Part E2, and Part E3 dose expansion: Must have diagnosis of cancer that is advanced or metastatic
+* Part B dose expansion: Must have confirmed Kirsten rat sarcoma viral oncogene homolog (KRAS) wild-type colorectal cancer that is metastatic or recurrent and has failed oxaliplatin- and irinotecan-based chemotherapy or who are intolerant of irinotecan or oxaliplatin
+* Part E2 dose expansion: must have cancer that is advanced or metastatic and have prior documentation of a mutation of PIK3CA
+* Part E3 dose expansion: must have advanced or metastatic ER-negative, PR-negative, and HER-2 non-overexpressing breast cancer
+* Must be available during the duration of the study and willing to follow the study procedures
+* Parts A and B: If participant is of reproductive potential, must agree to use medically approved contraceptive precautions during the study and for six months following the last dose of study drug
+* Parts C, D and E: If participant is of reproductive potential, must agree to use medically approved contraceptive precautions during the study and for three months following the last dose of study drug
+* If the participant is a female of childbearing potential, must have had a negative serum or urine pregnancy test within 14 days of the first dose of study drug and must not be breast feeding
+* Part E: Are able to swallow capsules or tablets
+
+Exclusion Criteria:
+
+* Have received more than 2 previous lines of cytotoxic chemotherapy (if receiving cisplatin, 5-FU or pemetrexed)
+* Must not have taken an unapproved drug as treatment for any indication within the last 28 days prior to starting study treatment
+* Must not have an active symptomatic fungal, bacterial or viral infection, including human immunodeficiency virus (HIV) or Hepatitis A, B, or C
+* Must not have a serious heart condition, such as congestive heart failure, unstable angina pectoris, or heart attack within the last three months
+* Must not have a family history of long QTc syndrome
+* Must not have a serotonin-secreting carcinoid tumor or a prior history of drug-induced serotonin syndrome
+* Must not have acute leukemia
+* Part E: Have insulin-dependent (type I) diabetes or a history of gestational diabetes
+* Part E: Prior treatment with a PI3K/mTOR inhibitor","Part A: Maximum Tolerated Dose and Schedule of Prexasertib in Combination with Cisplatin; Part B: Maximum Tolerated Dose of Prexasertib in Combination with Cetuximab; Part C: Maximum Tolerated Dose of Prexasertib in Combination with Pemetrexed; Part D: Maximum Tolerated Dose of Prexasertib in Combination with Fluorouracil (5-FU); Part E: Maximum Tolerated Dose of Prexasertib in Combination with LY3023414","Eli Lilly and Company",FALSE
+"NCT01505400","Integrated Molecular Profiling in Advanced Cancers Trial","ACTIVE_NOT_RECRUITING","2012-02","2027-07","OBSERVATIONAL",NA,3026,"Breast Cancer; Non-small Cell Lung Cancer; Colorectal Cancer; Genitourinary Cancer; Pancreatobiliary Gastrointestinal Cancer; Upper Aerodigestive Tract Cancer; Gynecological Cancers; Melanoma Cancers; Rare Cancers; Unknown Primary Cancers",NA,"Inclusion Criteria:
+
+* Patients with histological confirmation of advanced breast, non-small cell lung, colorectal, genitourinary, pancreatobiliary gastrointestinal, upper aerodigestive tract, gynecological, melanoma, unknown primary, and rare carcinomas who are candidates for systemic therapy, as well as patients who are phase I trial candidates.
+* Patient must be ≥ 18 years old.
+* Patient's ECOG performance status equal to 0 or 1.
+* All patients must have signed and dated an informed consent form.
+* All patients must have sufficient archived tumor tissue for molecular profiling.
+
+Exclusion Criteria:
+
+* None","Molecular profiling data to be made available in patient's electronic medical records.","University Health Network, Toronto",FALSE
+"NCT01282502","Midostaurin (PKC412) for Locally Advanced Rectal Cancer","COMPLETED","2011-08","2018-12","INTERVENTIONAL","PHASE1",19,"Adenocarcinoma of the Rectum","Midostaurin","Inclusion Criteria:
+
+* Adenocarcinoma of the rectum
+* T3/4 or N+ disease
+* Life expectancy \> 3 months
+* Normal organ and marrow function
+
+Exclusion Criteria:
+
+* Metastatic disease
+* Pregnant or breastfeeding
+* Prior radiotherapy
+* Receiving other investigational agents
+* History of inflammatory bowel disease
+* Active scleroderma or CREST syndrome
+* Uncontrolled intercurrent illness
+* History of a different malignancy unless disease free for at least 5 years
+* HIV or active viral hepatitis
+* Impaired cardiac function","To determine Maximum Tolerated Dose (MTD) of midostaurin in combination with standard 5-FU chemoradiation","Massachusetts General Hospital",FALSE
+"NCT04344795","Phase 1a/1b Study of TPST-1495 as a Single Agent and in Combination With Pembrolizumab in Subjects With Solid Tumors","COMPLETED","2020-05-06","2024-09-25","INTERVENTIONAL","PHASE1",89,"Solid Tumor; Colorectal Cancer; Non Small Cell Lung Cancer; Squamous Cell Carcinoma of Head and Neck; Urothelial Carcinoma; Endometrial Cancer; Gastroesophageal Junction Adenocarcinoma; Gastric Adenocarcinoma; Solid Tumors With PIK3Ca Mutation","TPST-1495 twice daily; TPST-1495 once daily or on intermittent schedule; Pembrolizumab","Subjects must meet all the following inclusion criteria to be eligible:
+
+1. Subjects must have a histologically-confirmed malignancy that is metastatic or unresectable for which there is no remaining standard therapy known to confer clinical benefit. While all solid tumor types are eligible for the dose-escalation and dose-finding portions of the study, there is a preference to enroll patients with colorectal cancer, squamous cell carcinoma of the head and neck, urothelial cancer, endometrial cancer, NSCLC, and gastric or gastroesophageal junction adenocarcinoma. The expansion cohorts are limited to the following tumor types: endometrial, SCCHN, CRC, and tumors with an activating mutation in PIK3Ca.
+2. Subjects must have a tumor that is at least 1 cm in a single dimension and is radiographically apparent on CT or MRI.
+3. Eastern Cooperative Oncology Group performance status of 0 or 1 at treatment initiation.
+4. Life expectancy estimated to be ≥ 12 weeks
+5. Adequate organ and marrow function (subjects must not have received transfusions or growth factor support within 1 month prior to first dose of investigational product) as defined below:
+
+   * Albumin ≥ 3.0 g/dL
+   * Hemoglobin ≥ 10.0 g/dL
+   * Absolute neutrophil count ≥ 1,000/mm3
+   * Platelet count ≥ 100,000/mm3
+   * Bilirubin ≤ 1.5 × institutional upper limit of normal (ULN); for subjects with documented/suspected Gilbert's disease, bilirubin should be ≤ 2 × ULN.
+   * Aspartate transaminase (AST) and alanine transaminase (ALT) ≤ 2.5 × ULN; for subjects with liver metastases, AST or ALT ≤ 5 × ULN
+   * Creatinine ≤ 1.5×ULN OR calculated creatinine clearance (CrCl) ≥ 60 mL/min for subjects with creatinine levels \> 1.5× ULN.
+
+Subjects who meet any of the following exclusion criteria will not be eligible to receive investigational product:
+
+1. Concurrent enrollment in another clinical study, unless it is an observational (non interventional) clinical study, a specimen-collection study or the follow-up period of an interventional study.
+2. Received more than 4 doses of nonsteroidal anti-inflammatory drugs or COX-2 inhibitors within 2 weeks prior to study treatment initiation.
+3. History of allergy or hypersensitivity, GI bleed, or ulceration secondary to nonsteroidal anti-inflammatory drugs or COX-2 inhibitors.
+4. History of GI ulcer within 1 year of treatment initiation or history of untreated helicobacter pylori infection. Subjects with history of treated helicobacter pylori infection with confirmation of eradication are eligible
+5. History of diverticulitis or any GI bleed within 2 years of treatment initiation.
+6. Receipt of any anticancer therapy within the following windows:
+
+   * Small molecule tyrosine kinase inhibitor (TKI) therapy (including investigational) within 2 weeks or 5 half-lives prior to treatment initiation, whichever is longer
+   * Any type of anti-cancer antibody or cytotoxic chemotherapy within 4 weeks prior to treatment initiation
+   * Radiation therapy for bone metastasis within 2 weeks, any other external radiation therapy within 4 weeks before treatment initiation. Patients with clinically relevant ongoing complications from prior radiation therapy are not eligible
+   * Other investigational therapy within 2 weeks or 5 half-lives prior to dosing, whichever is longer
+7. Subjects with active or untreated central nervous system (CNS) metastases
+8. New York Heart Association Classification II, III or IV.
+9. Baseline QTcF \> 470 milliseconds
+10. Receipt of live attenuated vaccines within 30 days prior to the first dose of investigational product. (Killed virus or other non-live vaccines are allowed (including most seasonal influenza vaccines, streptococcus pneumonia vaccines, and newly approved COVID-19 vaccines).
+11. Active autoimmune disease or inflammatory disorders including inflammatory bowel disease (e.g., ulcerative colitis or Crohn's disease) requiring systemic treatment (i.e., with use of disease modifying agents, systemic corticosteroids or immunosuppressive drug) within 2 years prior to treatment initiation.
+12. Known human immunodeficiency virus (HIV) infection, active Hepatitis B (HBV), or hepatitis C (HCV). Active HBV is defined as a known positive HBsAg result. Active HCV is defined by a known positive HCV antibody result and known quantitative HCV RNA results greater than the lower limits of detection of the assay. Patients receiving antiviral therapy for Hepatitis B or C also are not eligible
+13. Uncontrolled intercurrent illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations including a history of substance abuse that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent.
+14. Subjects who are receiving anti-coagulant therapy or who are considered to be at increased risk of bleeding (i.e bleeding disorder or coagulopathy).","Determination of maximum tolerated dose and/or recommended Phase 2 dose (RP2D) and optimum dose schedule for TPST-1495 as a single agent and in combination with pembrolizumab","Tempest Therapeutics",FALSE
+"NCT02230553","Lapatinib Plus Trametinib in KRAS Mutant NSCLC","COMPLETED","2014-10-07","2019-08-06","INTERVENTIONAL","PHASE1; PHASE2",35,"Colorectal Cancer","Lapatinib; trametinib","Inclusion Criteria:
+
+* Histological or cytological proof of metastatic NSCLC; for PART B: treated with first line therapy for metastatic disease only.
+* Written documentation of a known pathogenic KRAS (exon 2, 3 or 4) mutation and PIK3CA wild-type (exon 9 and 20)
+* Age ≥ 18 years
+* Able and willing to give written informed consent
+* WHO performance status of 0 or 1 (part A and B)
+
+Exclusion Criteria:
+
+* Any treatment with investigational drugs within 30 days prior to receiving the first dose of investigational treatment.
+* History of another primary malignancy
+* Symptomatic or untreated leptomeningeal disease
+* Symptomatic brain metastasis
+* History of interstitial lung disease or pneumonitis
+* Uncontrolled infectious disease or known Human Immunodeficiency Virus HIV-1 or HIV-2 type patients
+* Retinal degenerative disease (hereditary retinal degeneration or age-related macular degeneration), or a history of uveitis, retinal vein occlusion, central serous retinopathy, or retinal detachment
+* Patients with left ventricular ejection fraction (LVEF) \< 50%","Incidence rate of dose-limiting toxicities; progression free survival; overall response rate","The Netherlands Cancer Institute",FALSE
+"NCT03748667","Accuracy for Predicting Deep Submucosal Invasion","COMPLETED","2018-12-01","2022-10-30","OBSERVATIONAL",NA,426,"Colorectal Cancer; Colorectal Polyp","White light endoscopy (WLE); NBI/BLI +/- chromoendoscopy (NBIBLI +/- CE)","Inclusion criteria:
+
+* Non-pedunculated type 0 lesions in Paris classification (not obvious cancers)
+* Lesions larger than 10 mm
+
+Exclusion criteria are:
+
+* Lesions assessed as JNET 1 by the endoscopist or serrated by the pathologist
+* Previous biopsy or resection attempt
+* Previous CT, MR or USE
+* Unavailable histology
+* Inflammatory bowel disease
+* Informed consent not obtained
+* Protocol violation","The presence or absence of deep invasion according to the control test (WLE); The presence or absence of deep invasion according to the test evaluated (NBI/BLI +/- CE); The presence or absence of deep invasion according to the gold standard (histology)","Althaia Xarxa Assistencial Universitària de Manresa",FALSE
+"NCT01328171","FOLFOXIRI With or Without Panitumumab in Metastatic Colorectal Cancer (VOLFI)","COMPLETED","2011-04","2022-01","INTERVENTIONAL","PHASE2",93,"Metastatic Colorectal Cancer","FOLFOXIRI + Panitumumab; FOLFOXIRI","Inclusion Criteria:
+
+* Cohort I: Histologically confirmed and definitively inoperable or irresectable metastatic colorectal cancer. Focus on patients with large tumor load at metastatic sites and/or symptomatic metastatic disease
+* Cohort II: Chance of secondary resection with curative intent defined and reviewed by expert panel
+* Adult patients (≥ 18 years of age)
+* RAS wild-type tested in
+
+  * KRAS exon 2 (codons 12/13)
+  * KRAS exon 3 (codons 59/61)
+  * KRAS exon 4 (codons 117/146)
+  * NRAS exon 2 (codons 12/13)
+  * NRAS exon 3 (codons 59/61)
+  * NRAS exon 4 (codons 117/146) assessed by an institution participating in and certified by the specific working group of the Deutsche Gesellschaft für Pathologie)
+* At least one measurable lesion according to RECIST measured within 3 weeks prior to registration
+* No previous chemotherapy for metastatic disease (adjuvant chemotherapy for non-metastatic disease is allowed if terminated more than 6 months ago)
+* Performance status ECOG 0-1
+* Male and female subjects \> 18 years of age
+* Adequate haematological, hepatic, renal and metabolic function parameters:
+
+Leukocytes \> 3000/mm³, ANC ≥ 1500/mm3, platelets ≥ 100,000/mm3, Hb \> 9g/dl (may be transfused or treated with erythropoietin to maintain or exceed this level)Creatinine clearance ≥ 50 ml/min or serum creatinine ≤ 1.5 x upper limit of normal Bilirubin ≤ 1.5 x upper limit of normal, GOT-GPT ≤ 2.5 x upper limit of normal in absence of liver metastases, or ≤ 5 x upper limit of normal in presence of liver metastases, AP ≤ 5 x upper limit of normal Magnesium ≥ lower limit of normal; calcium ≥ lower limit of normal (may be substituted to maintain or exceed this level)
+
+* Negative pregnancy test and willingness to use highly effective methods of contraception (per institutional standard) during treatment and for 6 months (male or female) after the end of treatment (adequate: oral contraceptives, intrauterine device or barrier method in conjunction with spermicidal jelly).
+* Before subject registration, written informed consent must be given according to ICH-GCP, and national/local regulations.
+
+Exclusion Criteria:
+
+* Past or current history of malignancies except for the indication under this study and curatively treated:
+* Basal and squamous cell carcinoma of the skin
+* In-situ carcinoma of the cervix
+* Other malignant disease without recurrence after at least 5 years of follow-up
+* Clinically significant cardiovascular disease in (incl. myocardial infarction, unstable angina, symptomatic congestive heart failure, serious uncontrolled cardiac arrhythmia) ≤ 6 months before enrolment.
+* Clinically relevant interstitial lung disease, e.g. pneumonitis or pulmonary fibrosis or evidence of interstitial lung disease on baseline chest CT scan.
+* History of evidence upon physical examination of CNS disease unless adequately treated (e.g. primary brain tumour, seizure not controlled with standard medical therapy, brain metastases or history of stroke).
+* Pre-existing neuropathy \> grade 1 (NCI CTCAE), except for loss of tendon reflex
+* Allogeneic transplantation requiring immunosuppressive therapy.
+* Severe non-healing wounds, ulcers or bone fractions.
+* Evidence of bleeding diathesis or coagulopathy.
+* Patients not receiving therapeutic anticoagulation must have an INR \< 1,5 ULN and aPTT \< 1,5 ULN within 7 days prior to randomization. The use of full dose anticoagulants is allowed as long as the INR or aPTT is within therapeutic limits (according to the medical standard in the institution) and the patient has been on a stable dose for anticoagulants for at least two weeks at the time of randomisation.
+* Concomitant therapy with certain anti-viral medicines (sorivudine and brivudine or analogue compounds).
+* Major surgical procedure, open biopsy, nor significant traumatic injury within 28 days prior to study treatment start, or anticipation of the need for major surgical procedure during the course of the study except for surgery for colorectal cancer with curative intent and central venous line placement for chemotherapy administration.
+* Pregnancy or breastfeeding women.
+* Subjects with known allergy to the study drugs or to any of its excipients.
+* Known DPD deficiency.
+* Current or recent (within the 28 days prior to starting study treatment) treatment of another investigational drug or participation in another investigational study.
+* Known grade III/IV allergic reaction against monoclonal antibodies.
+* Any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol and follow-up schedule; those conditions should be discussed with the subject before registration in the trial.","overall response rate","AIO-Studien-gGmbH",FALSE
