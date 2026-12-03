@@ -1,3 +1,3 @@
-test_that("multiplication works", {
-  expect_equal(2 * 2, 4)
+test_that("ct_get dry run works", {
+  expect_equal(ct_get("version"), )
 })
