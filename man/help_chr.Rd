@@ -9,6 +9,9 @@ help_chr(x)
 \arguments{
 \item{list}{of parameters}
 }
+\value{
+grabs a vector of multiple elements and returns a semi-collon separated string
+}
 \description{
 Helper function to remove empty options and collapse into semi-colon separated queries
 }

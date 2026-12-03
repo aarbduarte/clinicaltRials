@@ -12,9 +12,9 @@ NULL
 #' @param locn Search for Clinical trials in specific locations
 #' @param status Which recrutment status it is in currently. I can be Active_not_recruiting, Completed, Enrolling_by_invitation, Not_yet_recruiting, Recruiting, Suspended, Terminated, Withdrawn, Available, No_longer_available, Temporarily_not_available, Approved_for_marketing, Withheld, Unknown
 #' @param phase Search for studies in a specificstage. It can be 'NA`, `EARLY_PHASE1`, `PHASE1`, `PHASE2`, `PHASE3`, `PHASE4`. NA is used to describe trials without FDA-defined phases, including trials of devices or behavioral interventions.
-#' @param adv To use with advance queries: AREA[StartDate]2022 ┃ AREA[MinimumAge]RANGE[MIN, 16 years] AND AREA[MaximumAge]RANGE[16 years, MAX]
-#' @param geo Filter by geo-function with the format [distance(latitude,longitude,distance)]. Currently only distance function is supported. Eg.: distance(39.0035707,-77.1013313,50mi)
-#' @param ids Comma separated ids [ NCT04852770, NCT01728545, NCT02109302 ]
+#' @param adv To use with advance queries: `AREA[StartDate]2022 ┃ AREA[MinimumAge]RANGE[MIN, 16 years] AND AREA[MaximumAge]RANGE[16 years, MAX]`
+#' @param geo Filter by geo-function with the format `[distance(latitude,longitude,distance)]`. Currently only distance function is supported. Eg.: distance(39.0035707,-77.1013313,50mi)
+#' @param ids Comma separated ids `[NCT04852770, NCT01728545, NCT02109302 ]`
 #' @param fields If specified, must be non-empty comma- or pipe-separated list of fields to return. If unspecified, all fields will be returned. Order of the fields does not matter.
 #' @param sort Comma- or pipe-separated list of sorting options of the studies. The returning studies are not sorted by default for a performance reason. Every list item contains a field/piece name and an optional sort direction (asc for ascending or desc for descending) after colon character.
 #' @param page_size Page size is maximum number of studies to return in response. It does not have to be the same for every page. If not specified or set to 0, the default value will be used. It will be coerced down to 1,000, if greater than that.

@@ -2,7 +2,7 @@
 #'
 #' @param list of parameters
 #'
-#' @returns
+#' @returns grabs a vector of multiple elements and returns a semi-collon separated string
 #' @export
 #'
 #' @examples

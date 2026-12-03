@@ -2,7 +2,7 @@
 #'
 #' @param fields Filter by piece names or field paths of leaf fields
 #'
-#' @returns
+#' @returns Value statistics of the study leaf fields.
 #' @export
 #'
 #' @examples

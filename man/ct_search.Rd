@@ -43,11 +43,11 @@ ct_search(
 
 \item{phase}{Search for studies in a specificstage. It can be 'NA\verb{, }EARLY_PHASE1\verb{, }PHASE1\verb{, }PHASE2\verb{, }PHASE3\verb{, }PHASE4`. NA is used to describe trials without FDA-defined phases, including trials of devices or behavioral interventions.}
 
-\item{adv}{To use with advance queries: AREA\link{StartDate}2022 ┃ AREA\link{MinimumAge}RANGE\link{MIN, 16 years} AND AREA\link{MaximumAge}RANGE\link{16 years, MAX}}
+\item{adv}{To use with advance queries: \verb{AREA[StartDate]2022 ┃ AREA[MinimumAge]RANGE[MIN, 16 years] AND AREA[MaximumAge]RANGE[16 years, MAX]}}
 
-\item{geo}{Filter by geo-function with the format \link{distance(latitude,longitude,distance)}. Currently only distance function is supported. Eg.: distance(39.0035707,-77.1013313,50mi)}
+\item{geo}{Filter by geo-function with the format \verb{[distance(latitude,longitude,distance)]}. Currently only distance function is supported. Eg.: distance(39.0035707,-77.1013313,50mi)}
 
-\item{ids}{Comma separated ids \link{ NCT04852770, NCT01728545, NCT02109302 }}
+\item{ids}{Comma separated ids \verb{[NCT04852770, NCT01728545, NCT02109302 ]}}
 
 \item{fields}{If specified, must be non-empty comma- or pipe-separated list of fields to return. If unspecified, all fields will be returned. Order of the fields does not matter.}
 

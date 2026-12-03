@@ -2,15 +2,17 @@
 
 export(ct_download)
 export(ct_enums)
+export(ct_flatten)
+export(ct_get)
 export(ct_get_study)
 export(ct_metadata)
 export(ct_search)
 export(ct_search_areas)
 export(ct_stats_sizes)
+export(ct_stats_total)
 export(ct_stats_values)
 export(ct_version)
 export(help_chr)
-importFrom(rlang,"%||%")
 importFrom(utils,
   head,
   write.csv

@@ -9,6 +9,9 @@ ct_stats_values(fields)
 \arguments{
 \item{fields}{Filter by piece names or field paths of leaf fields}
 }
+\value{
+Value statistics of the study leaf fields.
+}
 \description{
 Value statistics of the study leaf fields.
 }

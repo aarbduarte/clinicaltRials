@@ -8,9 +8,7 @@
 #' @examples
 #' foo <- ct_search(cond = "cancer", phase = "PHASE3", max_n = 2)
 #' ct_flatten(foo)
-#' @importFrom rlang %||%
-NULL
-
+#'
 ct_flatten <- function(studies) {
   purrr::map_dfr(studies, function(s) {
     p <- s$protocolSection
