@@ -8,8 +8,10 @@
 #' @export
 #'
 #' @examples
-#'
-#' ct_dowload()
+#' \dontrun{
+#' trials <- ct_search(cond = "colorectal cancer", term = "PIK3CA", max_n = 20)
+#' ct_download(trials, dir = tempdir(), prefix = "crc_pik3ca")
+#' }
 ct_download <- function(studies, dir = "clinicaltrials_data", prefix = "ct") {
   base::dir.create(dir, showWarnings = FALSE, recursive = TRUE)
   stamp  <- base::format(Sys.Date(), "%Y%m%d")

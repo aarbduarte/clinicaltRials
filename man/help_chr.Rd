@@ -7,7 +7,7 @@
 help_chr(x)
 }
 \arguments{
-\item{list}{of parameters}
+\item{x}{of parameters}
 }
 \value{
 grabs a vector of multiple elements and returns a semi-collon separated string

@@ -23,7 +23,10 @@ ct_get <- function(path, query = list(), dry_run = FALSE) {
       c(paste("URL:", resp$url),
         tryCatch(httr2::resp_body_string(resp), error = function(e) ""))
     })
-  if (dry_run) return(httr2::req_dry_run(req))                # prints the request, sends nothing
+  if (dry_run) { # prints the request, sends nothing
+    message("GET ", req$url)
+    return(invisible(req))
+  }
   resp <- httr2::req_perform(req)
   # The /studies/{id} + /studies endpoints can also return csv; we stay on JSON
   httr2::resp_body_json(resp, simplifyVector = FALSE)

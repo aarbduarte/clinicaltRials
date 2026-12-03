@@ -2,10 +2,6 @@ test_that("ct_get dry run works", {
   expect_type(ct_get("version",dry_run = T), "list")
 })
 
-test_that("ct_get can connect with host", {
-  expect_type(httr2::response(ct_get("version")), "list")
-})
-
 test_that("ct_get recieves a list", {
   expect_type(ct_get("version"), "list")
 })
@@ -17,17 +13,18 @@ test_that("a connection failure raises an error", {
 
 test_that("metadata endpoints hit the right paths", {
   cases <- list(
-    list(fn = ct_version,      path = "/version"),
-    list(fn = ct_metadata,     path = "/studies/metadata"),
-    list(fn = ct_search_areas, path = "/studies/search-areas"),
-    list(fn = ct_enums,        path = "/studies/enums"),
-    list(fn = ct_stats_sizes,   path = "/stats/fields/sizes"),
-    list(fn = ct_stats_total,   path = "stats/size")
+    list(fn = ct_version,      args = list(),           path = "/version$"),
+    list(fn = ct_metadata,     args = list(),           path = "/studies/metadata$"),
+    list(fn = ct_search_areas, args = list(),           path = "/studies/search-areas$"),
+    list(fn = ct_enums,        args = list(),           path = "/studies/enums$"),
+    list(fn = ct_stats_total,  args = list(),           path = "/stats/size$"),
+    list(fn = ct_stats_sizes,  args = list("Phase"),    path = "/stats/field/sizes\\?fields=Phase$"),
+    list(fn = ct_stats_values, args = list("Phase"),    path = "/stats/field/values\\?fields=Phase$")
   )
   for (cs in cases) {
     seen <- mock_api()
-    cs$fn()
-    expect_match(seen$urls, paste0("api/v2", cs$path, "$"), fixed = FALSE)
+    do.call(cs$fn, cs$args)
+    expect_match(seen$urls, paste0("api/v2", cs$path))
   }
 })
 

@@ -7,10 +7,10 @@
 ct_flatten(studies)
 }
 \arguments{
-\item{s}{list of studies retrieved from ct_search}
+\item{studies}{list of studies retrieved from ct_search}
 }
 \value{
-a tibble
+A tibble
 }
 \description{
 Flattens lists into a table

@@ -13,6 +13,7 @@ export(ct_stats_total)
 export(ct_stats_values)
 export(ct_version)
 export(help_chr)
+importFrom(rlang,"%||%")
 importFrom(utils,
   head,
   write.csv

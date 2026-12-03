@@ -20,6 +20,8 @@ Creates a directory and stores json and csv files
 Download data into a folder
 }
 \examples{
-
-ct_dowload()
+\dontrun{
+trials <- ct_search(cond = "colorectal cancer", term = "PIK3CA", max_n = 20)
+ct_download(trials, dir = tempdir(), prefix = "crc_pik3ca")
+}
 }

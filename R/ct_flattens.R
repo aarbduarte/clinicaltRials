@@ -1,16 +1,18 @@
 #' Flattens lists into a table
 #'
-#' @param s list of studies retrieved from ct_search
+#' @param studies list of studies retrieved from ct_search
 #'
-#' @returns a tibble
+#' @returns A tibble
 #' @export
 #'
 #' @examples
 #' foo <- ct_search(cond = "cancer", phase = "PHASE3", max_n = 2)
 #' ct_flatten(foo)
 #'
+#' @importFrom rlang %||%
+#' @export
 ct_flatten <- function(studies) {
-  purrr::map_dfr(studies, function(s) {
+  purrr::list_rbind(purrr::map(studies, function(s) {
     p <- s$protocolSection
     tibble::tibble(
       nct_id           = help_chr(p$identificationModule$nctId),
@@ -26,7 +28,7 @@ ct_flatten <- function(studies) {
       eligibility      = help_chr(p$eligibilityModule$eligibilityCriteria),  # biomarker criteria live here
       primary_outcomes = help_chr(purrr::map(p$outcomesModule$primaryOutcomes, "measure")),
       sponsor          = help_chr(p$sponsorCollaboratorsModule$leadSponsor$name),
-      has_results      = isTRUE(s$hasResults)
+      has_results = isTRUE(s$hasResults)
     )
-  })
+  }))
 }
