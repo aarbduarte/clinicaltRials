@@ -1,1 +1,6 @@
-require( c("devtools", "httr2", "jsonlite", "dplyr", "purrr", "tibble"))
+require("devtools")
+require("httr2")
+require("jsonlite")
+require("dplyr")
+require("purrr")
+require( "tibble")
