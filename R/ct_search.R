@@ -31,7 +31,7 @@ ct_search <- function(cond = NULL, intr = NULL, term = NULL, titles = NULL,
                       outc = NULL, spons = NULL, locn = NULL,
                       status = NULL, phase = NULL, adv = NULL,
                       geo = NULL, ids = NULL, fields = NULL, sort = NULL,
-                      page_size = 500, max_n = Inf, dry_run = FALSE) {
+                      page_size = 500, max_n = 50, dry_run = FALSE) {
 
   adv_all <- c(if (!is.null(phase)) sprintf("AREA[Phase](%s)", paste(phase, collapse = " OR ")),
                adv)
@@ -47,7 +47,7 @@ ct_search <- function(cond = NULL, intr = NULL, term = NULL, titles = NULL,
   if (dry_run) return(ct_get("studies", q, dry_run = TRUE))
 
   out <- list(); token <- NULL; total <- NULL
-  repeat {
+  repeat { # repeat untill token or results i empty
     res <- ct_get("studies", c(q, list(pageToken = token)))
     if (is.null(total)) { total <- res$totalCount; message("Matching studies: ", total) }
     out   <- c(out, res$studies)
@@ -56,3 +56,4 @@ ct_search <- function(cond = NULL, intr = NULL, term = NULL, titles = NULL,
   }
   head(out, max_n)
 }
+
